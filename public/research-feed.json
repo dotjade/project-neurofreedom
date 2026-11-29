@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T03:03:29Z",
-  "lastResearchDate": "2026-11-28",
+  "updatedAt": "2026-11-29T03:10:27Z",
+  "lastResearchDate": "2026-11-29",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A small brain stimulation report and a likely matching trial record give the same headline count, but the trial record’s score labels and values conflict. A pediatric study correction clarifies that its findings show associations, not predictions.",
+  "latestSummary": "A small UK trial in adults with severe, treatment-resistant Tourette syndrome found lower tic scores with brain stimulation on than off over two-week periods. It did not establish long-term benefit or safety.",
   "timeline": [
+    {
+      "date": "2026-11-29",
+      "title": "What a masked stimulation trial found",
+      "type": "Randomized crossover trial and protocol check",
+      "summary": "A small UK trial in adults with severe, treatment-resistant Tourette syndrome found lower tic scores with brain stimulation on than off over two-week periods. It did not establish long-term benefit or safety.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-29/report.md"
+    },
     {
       "date": "2026-11-28",
       "title": "When the same count can mean different things",
@@ -165,13 +172,6 @@
       "type": "Historical endpoint/protocol audit and evidence scan",
       "summary": "A small youth trial found a trained-tic signal at one week. Untrained-tic and lasting benefit remain unverified; a planned follow-up enrolled nobody. The scan found no qualifying new clinical result.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-06/report.md"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Check what the background changes.",
-      "type": "Historical provenance audit, synthetic methods and evidence scan",
-      "summary": "Exact study masks remain unverified. In a synthetic example, adding empty background changes a map score without changing overlap. No clinical result or treatment target follows; the scan found no qualifying new clinical evidence.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-05/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "linkState": "Direct PMC retrieval limited by browser check; full text indexed"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "linkState": "Publisher retrieval limited; PubMed primary abstract available"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "linkState": "Publisher full text reachable"
     }
   ],
@@ -266,6 +266,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-11-28",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-11-29",
+  "featuredActivityId": "notice-one-thing"
 }
