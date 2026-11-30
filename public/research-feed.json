@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:10:27Z",
-  "lastResearchDate": "2026-11-29",
+  "updatedAt": "2026-11-30T02:43:09Z",
+  "lastResearchDate": "2026-11-30",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A small UK trial in adults with severe, treatment-resistant Tourette syndrome found lower tic scores with brain stimulation on than off over two-week periods. It did not establish long-term benefit or safety.",
+  "latestSummary": "No new primary study or material safety finding was verified in this search. A protocol check confirmed that the recent UK stimulation trial tested tic severity under masking, but scheduled quality-of-life questionnaires before surgery and after open adjustment.",
   "timeline": [
+    {
+      "date": "2026-11-30",
+      "title": "Tic scores and daily life were measured at different stages",
+      "type": "Evidence scan and protocol check",
+      "summary": "No new primary study or material safety finding was verified in this search. A protocol check confirmed that the recent UK stimulation trial tested tic severity under masking, but scheduled quality-of-life questionnaires before surgery and after open adjustment.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-30/report.md"
+    },
     {
       "date": "2026-11-29",
       "title": "What a masked stimulation trial found",
@@ -165,13 +172,6 @@
       "type": "New measurement publication and historical mechanism audit",
       "summary": "A new pediatric video paper has reporting and validation limits. A historical behavioral audit found training signals without a validated personalized treatment rule or durable everyday transfer.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-07/report.md"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Practiced tics are not the whole picture.",
-      "type": "Historical endpoint/protocol audit and evidence scan",
-      "summary": "A small youth trial found a trained-tic signal at one week. Untrained-tic and lasting benefit remain unverified; a planned follow-up enrolled nobody. The scan found no qualifying new clinical result.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-06/report.md"
     }
   ],
   "findings": [
@@ -181,8 +181,8 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-11-29",
-      "linkState": "Direct PMC retrieval limited by browser check; full text indexed"
+      "checkedAt": "2026-11-30",
+      "linkState": "Direct PMC fetch returned a browser check; primary text indexed"
     },
     {
       "title": "Persistence deserves its own attention.",
@@ -190,8 +190,8 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-11-29",
-      "linkState": "Publisher retrieval limited; PubMed primary abstract available"
+      "checkedAt": "2026-11-30",
+      "linkState": "Publisher limited direct retrieval; PubMed record available"
     },
     {
       "title": "Shared improvement is not interchangeability.",
@@ -199,8 +199,8 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-11-29",
-      "linkState": "Publisher full text reachable"
+      "checkedAt": "2026-11-30",
+      "linkState": "Direct retrieval reached a cookie check; primary article text indexed"
     }
   ],
   "activities": [
@@ -266,6 +266,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-11-29",
-  "featuredActivityId": "notice-one-thing"
+  "activityEditionDate": "2026-11-30",
+  "featuredActivityId": "music-or-silence"
 }
