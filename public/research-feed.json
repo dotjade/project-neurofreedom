@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T02:43:09Z",
-  "lastResearchDate": "2026-11-30",
+  "updatedAt": "2026-12-01T03:06:53Z",
+  "lastResearchDate": "2026-12-01",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "No new primary study or material safety finding was verified in this search. A protocol check confirmed that the recent UK stimulation trial tested tic severity under masking, but scheduled quality-of-life questionnaires before surgery and after open adjustment.",
+  "latestSummary": "No new primary finding was verified in this limited scan. In a recent stimulation trial, the counts from two periods don’t show whether the same people reported problems in both. We checked what those counts can and cannot tell us.",
   "timeline": [
+    {
+      "date": "2026-12-01",
+      "title": "When two safety counts may include the same people",
+      "type": "Evidence scan and aggregate methods check",
+      "summary": "No new primary finding was verified in this limited scan. In a recent stimulation trial, the counts from two periods don’t show whether the same people reported problems in both. We checked what those counts can and cannot tell us.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-01/report.md"
+    },
     {
       "date": "2026-11-30",
       "title": "Tic scores and daily life were measured at different stages",
@@ -165,13 +172,6 @@
       "type": "Synthetic measurement methods and evidence scan",
       "summary": "In an artificial model, known stable measurements can distinguish two explanations. An unknown reporting shift makes them indistinguishable; more repeats cannot fix it. No clinical treatment claim follows.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-08/report.md"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "A useful result still has boundaries.",
-      "type": "New measurement publication and historical mechanism audit",
-      "summary": "A new pediatric video paper has reporting and validation limits. A historical behavioral audit found training signals without a validated personalized treatment rule or durable everyday transfer.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-07/report.md"
     }
   ],
   "findings": [
@@ -266,6 +266,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-11-30",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-01",
+  "featuredActivityId": "small-silly-mark"
 }
