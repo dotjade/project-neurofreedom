@@ -1,0 +1,298 @@
+{
+  "reviewed_head": "079ea6e0e3bf56955733ce45d8cf7a2cb11e733f",
+  "november_daily": [
+    {
+      "path": "updates/2026-11-01/report.md",
+      "sha": "d19cc5f3d4216292ec46aa8da6ca6a7e431ad875",
+      "heads": [
+        "## Result and decision",
+        "## New safety notice, narrowly interpreted",
+        "## Papers and trials: new retrieval is not new publication",
+        "## Bounded original analysis"
+      ]
+    },
+    {
+      "path": "updates/2026-11-02/report.md",
+      "sha": "2e17094ccc08b46c7e8316e638471218e373ee88",
+      "heads": [
+        "## Evidence scan",
+        "## Bounded research beyond collection",
+        "## Decision and inclusive scope",
+        "## Public journal and verification"
+      ]
+    },
+    {
+      "path": "updates/2026-11-03/report.md",
+      "sha": "86729b554aa4a36bca0b02947d190ae9e6d6ad61",
+      "heads": [
+        "## Evidence scan and safety",
+        "## Bounded research beyond collection",
+        "## Decision and inclusive scope",
+        "## Public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-04/report.md",
+      "sha": "a5f02678ca68e163cc848f2bfcb86f68f7090c14",
+      "heads": [
+        "## Evidence and safety scan",
+        "## Actual research beyond collection",
+        "## Decision and inclusive scope",
+        "## Public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-05/report.md",
+      "sha": "534cac6632d89a1563c3823415513d0c84225f58",
+      "heads": [
+        "## Evidence and safety scan",
+        "## Actual work beyond collection",
+        "## Decision and scope",
+        "## Public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-06/report.md",
+      "sha": "03251db114f36d59e5b9c954f358c22fc7468597",
+      "heads": [
+        "## Evidence and safety scan",
+        "## Actual work beyond collection",
+        "## Decision and scope",
+        "## Public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-07/report.md",
+      "sha": "ef38cf3a75b436cff27ea2aebe0c31d36058cc9e",
+      "heads": [
+        "## What changed",
+        "## Bounded question completed",
+        "## What was actually checked",
+        "## Next bounded decision"
+      ]
+    },
+    {
+      "path": "updates/2026-11-08/report.md",
+      "sha": "a4ac50fd82a870854fca93baab1e30786320a6b9",
+      "heads": [
+        "## What changed",
+        "## Bounded question completed",
+        "## What was actually checked",
+        "## Next bounded decision"
+      ]
+    },
+    {
+      "path": "updates/2026-11-09/report.md",
+      "sha": "582b64337932bbdc371db3087e4829cbfd7f515b",
+      "heads": [
+        "## What changed",
+        "## Bounded question completed",
+        "## Transfer and the next decision",
+        "## Checks and public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-10/report.md",
+      "sha": "687fac20c634d2b14d829276e26c13b62bf2b1c9",
+      "heads": [
+        "## Evidence scan",
+        "## Bounded analysis decision",
+        "## Public review and publication"
+      ]
+    },
+    {
+      "path": "updates/2026-11-11/report.md",
+      "sha": "3faf9c80daf647fc6a24c019aae509892729ddd5",
+      "heads": [
+        "## Evidence and safety scan",
+        "## Analysis reopening decision",
+        "## Public review and publication"
+      ]
+    },
+    {
+      "path": "updates/2026-11-12/report.md",
+      "sha": "51e71d6754c10f9c3b46d2203a5b3c41758178b4",
+      "heads": [
+        "## Evidence scan and coverage",
+        "## Bounded question advanced",
+        "## Recovery and verification"
+      ]
+    },
+    {
+      "path": "updates/2026-11-13/report.md",
+      "sha": "310d3a66d5d125f0be56e013d92accaf9b564b72",
+      "heads": [
+        "## New evidence, with a clear boundary",
+        "## Bounded question tested",
+        "## Next decision and public journal"
+      ]
+    },
+    {
+      "path": "updates/2026-11-14/report.md",
+      "sha": "a2deec0ed978b2850b819e7d33f99ea56acb46ab",
+      "heads": [
+        "## What was learned",
+        "## Public journal and limitations"
+      ]
+    },
+    {
+      "path": "updates/2026-11-15/report.md",
+      "sha": "eb4291046e7792fdd7a7cc3d4713aec6a4212492",
+      "heads": [
+        "## Bounded surveillance",
+        "## Historical bounded reanalysis: childhood tests and adult outcomes",
+        "## Journal check"
+      ]
+    },
+    {
+      "path": "updates/2026-11-16/report.md",
+      "sha": "f1e47e06f4104bd37ca49e570f4a910285a3588e",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Question and prediction",
+        "## Structured extraction and result",
+        "## Homepage check"
+      ]
+    },
+    {
+      "path": "updates/2026-11-17/report.md",
+      "sha": "d0fdf72e2564695e83d2c7b9981824fd77dd7bab",
+      "heads": [
+        "## Limited evidence scan",
+        "## Question, prediction and test",
+        "## Homepage and activity check"
+      ]
+    },
+    {
+      "path": "updates/2026-11-18/report.md",
+      "sha": "727608f0a608e16876b54be2ce03226f132bad5d",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Question and method",
+        "## Results",
+        "## Decision"
+      ]
+    },
+    {
+      "path": "updates/2026-11-19/report.md",
+      "sha": "fb8f9a14bc368dcbc987c54663ff953f61030ccf",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Question and prediction",
+        "## Interpretation and decision",
+        "## Journal maintenance"
+      ]
+    },
+    {
+      "path": "updates/2026-11-20/report.md",
+      "sha": "a542bda79ea5c03986cecb4e26b7b004e1502408",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Question, prediction and method",
+        "## Decision and next useful input",
+        "## Journal and link maintenance"
+      ]
+    },
+    {
+      "path": "updates/2026-11-21/report.md",
+      "sha": "1d4ce857815d76b7132e0e0218c1d64e5f3817f5",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Question, prediction and comparison",
+        "## Homepage and activity check"
+      ]
+    },
+    {
+      "path": "updates/2026-11-22/report.md",
+      "sha": "78c90a0425e5e7d22dad0093b7b076e1dca96ac1",
+      "heads": [
+        "## Bounded question and prediction",
+        "## Methods and results",
+        "## Daily scan and links",
+        "## Next decision"
+      ]
+    },
+    {
+      "path": "updates/2026-11-23/report.md",
+      "sha": "ad6fda1fb80f7b8f020141290f2e864ef1559701",
+      "heads": [
+        "## Scan and source verification",
+        "## Bounded question and prediction",
+        "## Methods and results",
+        "## Next decision and limitations"
+      ]
+    },
+    {
+      "path": "updates/2026-11-24/report.md",
+      "sha": "9c39fafdf04cd0a10955cd61218b7463c18c98ed",
+      "heads": [
+        "## Daily scan",
+        "## Bounded question and prediction",
+        "## Methods and results",
+        "## Next decision"
+      ]
+    },
+    {
+      "path": "updates/2026-11-25/report.md",
+      "sha": "c4816593de1863c66a8e559c227bf4faeabef633",
+      "heads": [
+        "## Bounded new-evidence scan",
+        "## Bounded question: can participation stand in for feeling engaged?",
+        "## Public link check"
+      ]
+    },
+    {
+      "path": "updates/2026-11-26/report.md",
+      "sha": "c2af8d5dfcc1597a622e0af522917d2d8660c0e8",
+      "heads": [
+        "## Evidence scan",
+        "## Bounded question: can work status capture opportunities someone did not pursue?",
+        "## Journal maintenance"
+      ]
+    },
+    {
+      "path": "updates/2026-11-27/report.md",
+      "sha": "5583edc1b6be5c708427596569d627ba18d372a5",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Bounded question: does a published measurement paper tighten the count without relying on a preprint?",
+        "## Public journal verification"
+      ]
+    },
+    {
+      "path": "updates/2026-11-28/report.md",
+      "sha": "18e4e6efbf798073637b3bfa59fcbf8e6db58e3b",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Bounded question: can the registry establish a tic-only responder count?",
+        "## Journal verification"
+      ]
+    },
+    {
+      "path": "updates/2026-11-29/report.md",
+      "sha": "96c616e7a01b82135bb862c0b0d4c4a5a22996fb",
+      "heads": [
+        "## Bounded evidence scan",
+        "## Bounded question: what effect did the masked trial estimate, and how large could it be?",
+        "## Journal verification"
+      ]
+    },
+    {
+      "path": "updates/2026-11-30/report.md",
+      "sha": "4a1d7571257b082c35506ef341b3f9e9385e8430",
+      "heads": [
+        "## Bounded evidence scan",
+        "## New bounded check: were daily life and tic severity tested under the same contrast?",
+        "## US correspondence: provenance correction, not new participants",
+        "## Source checks and next decision"
+      ]
+    }
+  ],
+  "weekly_available": [
+    "2026-11-01",
+    "2026-11-08",
+    "2026-11-22",
+    "2026-11-29"
+  ],
+  "limits": "Daily manifest confirms 30 files; monthly synthesis does not re-extract every source."
+}

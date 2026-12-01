@@ -4,7 +4,9 @@
 
 Searched for Tourette syndrome and chronic tic disorders through 1 December, with a 30 November to 1 December entry-date and publication-date window. The planned official PubMed ESearch query was `("Tourette Syndrome"[Mesh] OR Tourette[tiab] OR "tic disorder"[tiab] OR "tic disorders"[tiab] OR "chronic tics"[tiab])`, separately filtered by EDAT and PDAT. The planned ClinicalTrials.gov v2 query was condition `Tourette OR tic disorder` with `AREA[LastUpdatePostDate]RANGE[11/30/2026,12/01/2026]`. Direct API requests were not retrievable in this environment, so neither query has a verified count. Date-focused PubMed-indexed and publisher searches resurfaced the already reviewed UK Op-TICS trial and US adaptive-stimulation correspondence; neither was counted as a new study. Targeted medRxiv/bioRxiv and FDA, EMA and UK regulator web searches did not verify a qualifying new paper or material safety notice. The December 1 date on a secondary search result for [NCT07137442](https://clinicaltrials.gov/study/NCT07137442) was an estimated start rather than evidence of a new result, and the official public page did not expose sufficient details in direct retrieval. No qualifying new primary finding was verified in the sources accessible today. This scan cannot rule out new publications, registry changes or safety notices.
 
-## Bounded reanalysis: who reported an adverse event in both phases?
+## Reproducibility check: who reported an adverse event in both phases?
+
+This is a shorter independent recomputation of the published margins already analyzed in the [November 29 weekly synthesis](../2026-11-29-weekly-synthesis.md#reproducible-audit-can-the-op-tics-adverse-event-margins-recover-a-paired-result). It adds neither new clinical evidence nor an independent cohort.
 
 **Prediction.** The two counts in the [Op-TICS primary abstract](https://pubmed.ncbi.nlm.nih.gov/43103436/) cannot identify whether the same people reported an adverse event during masked stimulation-on and stimulation-off periods. A matched aggregate table would resolve that uncertainty.
 

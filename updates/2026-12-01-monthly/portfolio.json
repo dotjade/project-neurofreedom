@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-01",
+  "scope": "Research work priority only, not a treatment ranking",
+  "rows": [
+    {
+      "id": "H01",
+      "target": "CELSR3 downstream repair",
+      "tier": "B",
+      "verified_anchor_and_replication": "Rare-variant association plus model perturbation; variant phenotypes differ and adult rescue is unproved. The 2026 gene map is not independent replication of reused samples.",
+      "discriminant": "Engaged correction after maturation fails to restore a prespecified network phenotype across variants.",
+      "december_disposition": "Preclinical only. Preserve variant discordance; no mature, pattern-specific rescue in independent human-relevant models verified."
+    },
+    {
+      "id": "H02",
+      "target": "NRXN1/CNTN6 synaptic dosage",
+      "tier": "B",
+      "verified_anchor_and_replication": "Rare, pleiotropic CNV associations; deletion and duplication are not the same perturbation or established shared endotype.",
+      "discriminant": "Separate classes fail to converge beyond non-TS developmental controls.",
+      "december_disposition": "Pleiotropic rare variants; separate deletion and duplication. Only cohort-deduplicated aggregate mapping now."
+    },
+    {
+      "id": "H03",
+      "target": "5q15 regulatory program",
+      "tier": "B",
+      "verified_anchor_and_replication": "GWAS locus association; effector gene, tissue and direction unresolved; summary statistics are not verified acquired.",
+      "discriminant": "Fine-mapped regulatory evidence favors another gene or validated perturbation misses the nominated phenotype.",
+      "december_disposition": "No lawful compatible summary-statistic/reference pair acquired; no effector gene or manipulation nominated from proximity."
+    },
+    {
+      "id": "H04",
+      "target": "ASH1L downstream module",
+      "tier": "C",
+      "verified_anchor_and_replication": "Genetic/model support does not prove selective mature rescue; broad chromatin effects complicate specificity.",
+      "discriminant": "Selective engaged module correction fails, or only early global correction works.",
+      "december_disposition": "Defer intervention investment; broad chromatin effects and no selective engaged rescues. Conditional specialist mechanism work only."
+    },
+    {
+      "id": "H05",
+      "target": "HDC/histamine endotype",
+      "tier": "B",
+      "verified_anchor_and_replication": "Rare etiologic human/model anchor, not general histamine deficiency; the October pilot pools diagnoses and cannot validate a TS selector.",
+      "discriminant": "Neural signature fails independent replication or response is nonspecific motor suppression.",
+      "december_disposition": "Rare family/model mechanism only; no general peripheral classifier, validated subgroup, or treatment extrapolation."
+    },
+    {
+      "id": "H06",
+      "target": "cell-specific D3 localization",
+      "tier": "B",
+      "verified_anchor_and_replication": "CELSR3 model perturbation is a causal preclinical lead, not human target validation; global antagonism combines compartments.",
+      "discriminant": "Cell-restricted normalization fails while nonspecific motor suppression changes behavior.",
+      "december_disposition": "Keep linked to H01 rather than treating shared model data as replication. Require independent cell-specific findings and ordinary-movement controls."
+    },
+    {
+      "id": "H07",
+      "target": "D1 plus durable learning",
+      "tier": "B",
+      "verified_anchor_and_replication": "Randomized on-treatment D1 benefit anchors the idea; responder withdrawal is maintenance, small adult evidence uncertain. Durable synergy itself untested.",
+      "discriminant": "Informative factorial interaction and post-exposure contrast exclude worthwhile added durability.",
+      "december_disposition": "Controlled treatment evidence remains, but monthly synthesis already clarifies responder enrichment; reopen for a new comparable adult estimate or controlled durability evidence, not another withdrawal reinterpretation."
+    },
+    {
+      "id": "H08",
+      "target": "parvalbumin timing",
+      "tier": "B",
+      "verified_anchor_and_replication": "Small severe-adult postmortem association cannot separate cell number/state or cause/consequence.",
+      "discriminant": "Restored selective timing leaves abnormal release unchanged, or only suppresses ordinary movement.",
+      "december_disposition": "Cell number versus cell state inference remains unresolved; no independently verified human causal assay or cell therapy path."
+    },
+    {
+      "id": "H09",
+      "target": "cholinergic dynamics",
+      "tier": "B",
+      "verified_anchor_and_replication": "Model ablation supports plausibility; human VAChT PET null challenges universal terminal loss. Timing is a distinct unproved claim, not a null-evasion device.",
+      "discriminant": "Timing-matched intervention fails against activity-matched control with engagement.",
+      "december_disposition": "Model perturbation and human terminal-density null address different questions. Timing claim remains falsifiable and unverified."
+    },
+    {
+      "id": "H10",
+      "target": "microglial state",
+      "tier": "C",
+      "verified_anchor_and_replication": "Six-versus-six postmortem association, no established upstream causality; donor and tissue confounding remain.",
+      "discriminant": "Temporal cell-swap/correction shows neuronal defect independent of microglial state.",
+      "december_disposition": "No direction or independent causal replication. Do not promote exploratory blood overlap, infection hypotheses, or immune intervention."
+    },
+    {
+      "id": "H11",
+      "target": "MSN metabolism",
+      "tier": "C",
+      "verified_anchor_and_replication": "Transcription is not respiration; compensation, treatment and tissue effects remain viable explanations.",
+      "discriminant": "Verified metabolic normalization leaves dysfunction unchanged or worsens it.",
+      "december_disposition": "Same postmortem donor set as H10; transcript changes are not metabolic flux. No clinical or nutritional escalation."
+    },
+    {
+      "id": "H12",
+      "target": "compensatory SMA GABA",
+      "tier": "B",
+      "verified_anchor_and_replication": "Human MRS association, age-study disagreement, no replicated treatment-selector interaction.",
+      "discriminant": "Reliable externally tested marker adds no predictive treatment interaction beyond clinical baseline.",
+      "december_disposition": "No calibrated externally replicated predictive interaction. Bulk GABA and age-dependent findings do not identify a treatment selector."
+    },
+    {
+      "id": "H13",
+      "target": "NMDA learning augmentation",
+      "tier": "B",
+      "verified_anchor_and_replication": "Small targeted-tic pilot versus negative generic glutamatergic trials; no demonstrated global durable generalization.",
+      "discriminant": "Adequate engaged learning change fails to generalize or persist.",
+      "december_disposition": "Small targeted-tic result did not verify transfer; planned multisession trial withdrawn at zero enrolled. No new replication, generic glutamate inference or test here."
+    },
+    {
+      "id": "H14",
+      "target": "endocannabinoid selector",
+      "tier": "C",
+      "verified_anchor_and_replication": "Small positive crossover, larger inconclusive CANNA-TICS primary endpoint and negative MAGL trial; no independent selector. Weekly direct-function audit does not establish superiority.",
+      "discriminant": "Prespecified biomarker fails replicated interaction with informative precision.",
+      "december_disposition": "CANNA-TICS direct function analyses do not establish superiority; documentation gate closed unless missing sources surface. Contradictory and negative findings constrain any biomarker story."
+    },
+    {
+      "id": "H15",
+      "target": "network-informed cortical targeting",
+      "tier": "B",
+      "verified_anchor_and_replication": "Severe-adult connectivity associations and convergent cohorts are useful; not randomized superiority of targeting. Negative SMA trial retained.",
+      "discriminant": "Group-map specificity fails spatial nulls, or an informative randomized comparison excludes worthwhile superiority despite verified engagement.",
+      "december_disposition": "Group-only maps were retrieved and characterized in November. Hold actual replication pending exact reuse-permitted atlas and masks, spatial transform and version provenance; no more stand-in-map comparisons."
+    },
+    {
+      "id": "H16",
+      "target": "responsive DBS",
+      "tier": "A",
+      "verified_anchor_and_replication": "Small refractory-adult feasibility cohorts, overlapping reports, state/recall mismatches; functional superiority unproved.",
+      "discriminant": "Held-out decoding fails or no worthwhile exposure-adjusted benefit over optimized continuous DBS.",
+      "december_disposition": "Raise public adult evidence extraction only. Optimized on/off tic signal and US adaptive follow-up are different estimands; no adaptive superiority, function transfer or device study authorization."
+    },
+    {
+      "id": "H17",
+      "target": "MNS sensory mechanism",
+      "tier": "B",
+      "verified_anchor_and_replication": "Short-term controlled benefit retained; rhythm-versus-arrhythmia contrast challenges rhythm necessity, follow-up attrition limits durability.",
+      "discriminant": "Sensation-matched control and engagement comparison fail the specific mechanism.",
+      "december_disposition": "Controlled short-term benefit remains evidence, but specific rhythmic-gating claim is not validated. Reopen targeted evidence only with informative new comparator or follow-up."
+    },
+    {
+      "id": "H18",
+      "target": "personalized CBIT",
+      "tier": "A",
+      "verified_anchor_and_replication": "Pediatric/adult randomized symptomatic benefit is established anchor; returnee maintenance and functional contrasts do not validate model-guided matching.",
+      "discriminant": "Identifiable parameters fail to improve outcomes over equal-intensity standard care out of sample.",
+      "december_disposition": "Prioritize function, nonresponse, harms and reach, not another latent-mechanism simulation. No measurement anchor or patient-specific matching rule validated."
+    },
+    {
+      "id": "H19",
+      "target": "protective developmental trajectory",
+      "tier": "B",
+      "verified_anchor_and_replication": "Longitudinal associations and ascertainment discordance, not causal protection or universal remission. Adult severe persistence explicitly retained.",
+      "discriminant": "Marker fails external prospective value or targeted functional perturbation fails.",
+      "december_disposition": "Require independent longitudinal, repeated measurements with adult persistence and ascertainment represented. No generic dataset search or assumption of universal improvement."
+    },
+    {
+      "id": "H20",
+      "target": "SHH-GLI/ciliary rescue",
+      "tier": "B",
+      "verified_anchor_and_replication": "Few-donor organoids support developmental mechanism exploration, not mature therapeutic reversibility.",
+      "discriminant": "Blinded independent donor replication or late rescue fails.",
+      "december_disposition": "Small donor model supports hypotheses about development only. Require donor-balanced independent replication and selective late rescue before translational interest."
+    }
+  ]
+}
