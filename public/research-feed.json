@@ -172,13 +172,6 @@
       "type": "Historical measurement-anchor audit and evidence scan",
       "summary": "Six historical reports support useful measurement tools. The inspected evidence does not establish a stable external anchor that separates urge generation from action control. Source-access limits remain; no treatment rule follows.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-09/report.md"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Precision cannot replace an assumption.",
-      "type": "Synthetic measurement methods and evidence scan",
-      "summary": "In an artificial model, known stable measurements can distinguish two explanations. An unknown reporting shift makes them indistinguishable; more repeats cannot fix it. No clinical treatment claim follows.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-08/report.md"
     }
   ],
   "findings": [
