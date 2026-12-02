@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T03:06:53Z",
-  "lastResearchDate": "2026-12-01",
+  "updatedAt": "2026-12-02T02:56:31Z",
+  "lastResearchDate": "2026-12-02",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "No new primary finding was verified in this limited scan. In a recent stimulation trial, the counts from two periods don’t show whether the same people reported problems in both. We checked what those counts can and cannot tell us.",
+  "latestSummary": "No new primary finding was verified in this limited scan. In one trial of older teens and adults, tic severity improved more with behavior therapy, but the same trial did not establish a matching benefit in self-reported work interference. Those are different outcomes.",
   "timeline": [
+    {
+      "date": "2026-12-02",
+      "title": "Tic improvement and work interference are different outcomes",
+      "type": "Evidence scan and randomized-cohort outcome check",
+      "summary": "No new primary finding was verified in this limited scan. In one trial of older teens and adults, tic severity improved more with behavior therapy, but the same trial did not establish a matching benefit in self-reported work interference. Those are different outcomes.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-02/report.md"
+    },
     {
       "date": "2026-12-01",
       "title": "When two safety counts may include the same people",
@@ -266,6 +273,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-01",
-  "featuredActivityId": "small-silly-mark"
+  "activityEditionDate": "2026-12-02",
+  "featuredActivityId": "rest-or-leave"
 }
