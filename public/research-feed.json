@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T02:56:31Z",
-  "lastResearchDate": "2026-12-02",
+  "updatedAt": "2026-12-03T02:48:22Z",
+  "lastResearchDate": "2026-12-03",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "No new primary finding was verified in this limited scan. In one trial of older teens and adults, tic severity improved more with behavior therapy, but the same trial did not establish a matching benefit in self-reported work interference. Those are different outcomes.",
+  "latestSummary": "No new primary result was verified in this limited scan. An adult survey counted missed workdays separately from days when working was harder. Both had a median of zero, but their averages differed. Attendance alone does not describe how work is going.",
   "timeline": [
+    {
+      "date": "2026-12-03",
+      "title": "Being at work and managing at work are different",
+      "type": "Evidence scan and adult survey measurement check",
+      "summary": "No new primary result was verified in this limited scan. An adult survey counted missed workdays separately from days when working was harder. Both had a median of zero, but their averages differed. Attendance alone does not describe how work is going.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-03/report.md"
+    },
     {
       "date": "2026-12-02",
       "title": "Tic improvement and work interference are different outcomes",
@@ -165,13 +172,6 @@
       "type": "Evidence scan and analysis-feasibility decision",
       "summary": "No qualifying new clinical evidence was verified. Two registry dates changed without results. Required measurement, map and outcome inputs remain missing; no duplicate analysis or simulation was run.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-10/report.md"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "A measure needs a stable meaning.",
-      "type": "Historical measurement-anchor audit and evidence scan",
-      "summary": "Six historical reports support useful measurement tools. The inspected evidence does not establish a stable external anchor that separates urge generation from action control. Source-access limits remain; no treatment rule follows.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-09/report.md"
     }
   ],
   "findings": [
@@ -266,6 +266,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-02",
-  "featuredActivityId": "rest-or-leave"
+  "activityEditionDate": "2026-12-03",
+  "featuredActivityId": "notice-one-thing"
 }
