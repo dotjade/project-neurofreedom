@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T02:48:22Z",
-  "lastResearchDate": "2026-12-03",
+  "updatedAt": "2026-12-04T03:25:34Z",
+  "lastResearchDate": "2026-12-04",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "No new primary result was verified in this limited scan. An adult survey counted missed workdays separately from days when working was harder. Both had a median of zero, but their averages differed. Attendance alone does not describe how work is going.",
+  "latestSummary": "No new primary result was verified in this limited scan. In an existing trial, clinician-rated tic scores favored therapy at six months, but the youth-reported quality-of-life result was less certain. A companion analysis counted school absences without testing whether therapy reduced them.",
   "timeline": [
+    {
+      "date": "2026-12-04",
+      "title": "Tic scores, quality of life, and school attendance",
+      "type": "Evidence scan and pediatric trial outcome check",
+      "summary": "No new primary result was verified in this limited scan. In an existing trial, clinician-rated tic scores favored therapy at six months, but the youth-reported quality-of-life result was less certain. A companion analysis counted school absences without testing whether therapy reduced them.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-04/report.md"
+    },
     {
       "date": "2026-12-03",
       "title": "Being at work and managing at work are different",
@@ -165,13 +172,6 @@
       "type": "Evidence scan and analysis-feasibility decision",
       "summary": "One registry moved its estimated start without posting results. No qualifying new primary result was verified. Required analysis inputs remain missing, so closed audits and simulations stayed stopped.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-11/report.md"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "A stopped analysis needs a clear reason.",
-      "type": "Evidence scan and analysis-feasibility decision",
-      "summary": "No qualifying new clinical evidence was verified. Two registry dates changed without results. Required measurement, map and outcome inputs remain missing; no duplicate analysis or simulation was run.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-10/report.md"
     }
   ],
   "findings": [
@@ -181,8 +181,8 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-11-30",
-      "linkState": "Direct PMC fetch returned a browser check; primary text indexed"
+      "checkedAt": "2026-12-04",
+      "linkState": "Direct PMC fetch returned an access check"
     },
     {
       "title": "Persistence deserves its own attention.",
@@ -190,8 +190,8 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-11-30",
-      "linkState": "Publisher limited direct retrieval; PubMed record available"
+      "checkedAt": "2026-12-04",
+      "linkState": "Publisher denied automated fetch; link status not resolved"
     },
     {
       "title": "Shared improvement is not interchangeability.",
@@ -199,8 +199,8 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-11-30",
-      "linkState": "Direct retrieval reached a cookie check; primary article text indexed"
+      "checkedAt": "2026-12-04",
+      "linkState": "Publisher returned a cookie challenge; link status not resolved"
     }
   ],
   "activities": [
@@ -266,6 +266,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-03",
-  "featuredActivityId": "notice-one-thing"
+  "activityEditionDate": "2026-12-04",
+  "featuredActivityId": "music-or-silence"
 }
