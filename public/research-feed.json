@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T03:11:30Z",
-  "lastResearchDate": "2026-12-13",
+  "updatedAt": "2026-12-14T02:56:16Z",
+  "lastResearchDate": "2026-12-14",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A new registry study reported lower scores after deep brain stimulation in people with treatment-resistant Tourette syndrome. At five years, scores were available for 35 people, compared with 334 at baseline. Our check shows why those averages alone cannot tell us how much the same people improved.",
+  "latestSummary": "Two small studies in adults with severe Tourette syndrome tested whether switching brain stimulation on improved tic scores after surgery. One found lower scores; the other found no clear difference. Neither tells us whether the benefit lasts five years or continues with stimulation off. Our limited scan found no new indexed studies or trial updates today.",
   "timeline": [
+    {
+      "date": "2026-12-14",
+      "title": "What a short sham comparison can tell us",
+      "type": "Evidence scan and comparison of existing DBS trials",
+      "summary": "Two small studies in adults with severe Tourette syndrome tested whether switching brain stimulation on improved tic scores after surgery. One found lower scores; the other found no clear difference. Neither tells us whether the benefit lasts five years or continues with stimulation off. Our limited scan found no new indexed studies or trial updates today.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-14/report.md"
+    },
     {
       "date": "2026-12-13",
       "title": "What the five-year tic scores can tell us",
@@ -165,13 +172,6 @@
       "type": "Secondary evidence and historical comparison",
       "summary": "A new ecopipam review is not a new trial. Three older reports measure different aspects of tics and burden, with shared-cohort and reporting limits. No new primary finding or trial result was verified in the bounded scan; preprint coverage is partial.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-13/report.md"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Check what a correction changes.",
-      "type": "Historical correction audit and limited evidence scan",
-      "summary": "The correction text remains unavailable, so its scientific impact is unknown. No existing claim was found to depend on its paper. No new primary tic result was verified; preprint coverage was partial.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-12/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "linkState": "Abstract verified through NCBI EFetch; direct PubMed returned HTTP 203"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "linkState": "Direct PMC fetch returned HTTP 203; article availability not resolved"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "linkState": "Publisher returned HTTP 403 to automated fetch; link status not resolved"
     },
     {
@@ -208,7 +208,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "linkState": "Publisher article returned HTTP 200"
     }
   ],
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-13",
-  "featuredActivityId": "rest-or-leave"
+  "activityEditionDate": "2026-12-14",
+  "featuredActivityId": "notice-one-thing"
 }
