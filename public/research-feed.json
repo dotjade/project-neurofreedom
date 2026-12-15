@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T02:56:16Z",
-  "lastResearchDate": "2026-12-14",
+  "updatedAt": "2026-12-15T02:50:09Z",
+  "lastResearchDate": "2026-12-15",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "Two small studies in adults with severe Tourette syndrome tested whether switching brain stimulation on improved tic scores after surgery. One found lower scores; the other found no clear difference. Neither tells us whether the benefit lasts five years or continues with stimulation off. Our limited scan found no new indexed studies or trial updates today.",
+  "latestSummary": "An NIH study record was updated, but it contains no results. The study plans to compare a brain-wave measure just before motor tics in two groups of adults. A difference between group averages would not show whether the measure can reliably distinguish individuals. Our limited scan found no new indexed papers.",
   "timeline": [
+    {
+      "date": "2026-12-15",
+      "title": "What a brain-wave comparison can tell us",
+      "type": "Registry update and study design check",
+      "summary": "An NIH study record was updated, but it contains no results. The study plans to compare a brain-wave measure just before motor tics in two groups of adults. A difference between group averages would not show whether the measure can reliably distinguish individuals. Our limited scan found no new indexed papers.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-15/report.md"
+    },
     {
       "date": "2026-12-14",
       "title": "What a short sham comparison can tell us",
@@ -165,13 +172,6 @@
       "type": "Conference-aggregate audit and access-limited scan",
       "summary": "An adult conference abstract does not yet supply calibrated or treatment-predictive evidence. A reproducible uncertainty check preserves that limit. No new peer-reviewed primary result was verified; registry access was limited.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-14/report.md"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "A new review, and a closer look at what tic measures mean",
-      "type": "Secondary evidence and historical comparison",
-      "summary": "A new ecopipam review is not a new trial. Three older reports measure different aspects of tics and burden, with shared-cohort and reporting limits. No new primary finding or trial result was verified in the bounded scan; preprint coverage is partial.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-13/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-14",
-  "featuredActivityId": "notice-one-thing"
+  "activityEditionDate": "2026-12-15",
+  "featuredActivityId": "music-or-silence"
 }
