@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:50:09Z",
-  "lastResearchDate": "2026-12-15",
+  "updatedAt": "2026-12-16T02:52:12Z",
+  "lastResearchDate": "2026-12-16",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "An NIH study record was updated, but it contains no results. The study plans to compare a brain-wave measure just before motor tics in two groups of adults. A difference between group averages would not show whether the measure can reliably distinguish individuals. Our limited scan found no new indexed papers.",
+  "latestSummary": "An updated adolescent study record has no results yet. It plans to use the same hand-coordination test that was linked to later tic severity in a small earlier study. Its two-year follow-up can test part of that finding, not whether the link lasts into adulthood or predicts an individual’s course.",
   "timeline": [
+    {
+      "date": "2026-12-16",
+      "title": "Will an older motor-skills finding hold up?",
+      "type": "Registry update and historical design comparison",
+      "summary": "An updated adolescent study record has no results yet. It plans to use the same hand-coordination test that was linked to later tic severity in a small earlier study. Its two-year follow-up can test part of that finding, not whether the link lasts into adulthood or predicts an individual’s course.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-16/report.md"
+    },
     {
       "date": "2026-12-15",
       "title": "What a brain-wave comparison can tell us",
@@ -165,13 +172,6 @@
       "type": "Published-study reanalysis and limited scan",
       "summary": "In an older follow-up, none of the reported links passed an exploratory check for multiple comparisons. The study still suggests questions to test in new groups. No new primary result was verified in the limited scan.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-15/report.md"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "A promising measure still needs the right test.",
-      "type": "Conference-aggregate audit and access-limited scan",
-      "summary": "An adult conference abstract does not yet supply calibrated or treatment-predictive evidence. A reproducible uncertainty check preserves that limit. No new peer-reviewed primary result was verified; registry access was limited.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-14/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-15",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-16",
+  "featuredActivityId": "small-silly-mark"
 }
