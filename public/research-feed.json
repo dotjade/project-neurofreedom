@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:52:12Z",
-  "lastResearchDate": "2026-12-16",
+  "updatedAt": "2026-12-17T03:28:25.068Z",
+  "lastResearchDate": "2026-12-17",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "An updated adolescent study record has no results yet. It plans to use the same hand-coordination test that was linked to later tic severity in a small earlier study. Its two-year follow-up can test part of that finding, not whether the link lasts into adulthood or predicts an individual’s course.",
+  "latestSummary": "A newly indexed survey of 200 public mental health clinicians in New South Wales found that fewer than 1 in 10 rated themselves competent to provide cognitive or behavioral therapy for Tourette syndrome. This measures self-reported readiness in one workforce, not actual care quality or treatment outcomes.",
   "timeline": [
+    {
+      "date": "2026-12-17",
+      "title": "How ready do clinicians feel to care for Tourette syndrome?",
+      "type": "Newly indexed clinician survey and aggregate comparison",
+      "summary": "A newly indexed survey of 200 public mental health clinicians in New South Wales found that fewer than 1 in 10 rated themselves competent to provide cognitive or behavioral therapy for Tourette syndrome. This measures self-reported readiness in one workforce, not actual care quality or treatment outcomes.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-17/report.md"
+    },
     {
       "date": "2026-12-16",
       "title": "Will an older motor-skills finding hold up?",
@@ -165,13 +172,6 @@
       "type": "Published measurement audit and limited scan",
       "summary": "Three older studies clarified why pain, sleep and participation need separate measures. None established that the scores can be compared across ages and tic severity. No new primary result was verified in the limited scan.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-16/report.md"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "Tic scores and day-to-day impact need separate checks.",
-      "type": "Published-study reanalysis and limited scan",
-      "summary": "In an older follow-up, none of the reported links passed an exploratory check for multiple comparisons. The study still suggests questions to test in new groups. No new primary result was verified in the limited scan.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-15/report.md"
     }
   ],
   "findings": [
@@ -181,8 +181,8 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-14",
-      "linkState": "Abstract verified through NCBI EFetch; direct PubMed returned HTTP 203"
+      "checkedAt": "2026-12-17",
+      "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
       "title": "Daily life belongs beside tic counts.",
@@ -190,8 +190,8 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-14",
-      "linkState": "Direct PMC fetch returned HTTP 203; article availability not resolved"
+      "checkedAt": "2026-12-17",
+      "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
       "title": "Persistence deserves its own attention.",
@@ -199,8 +199,8 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-14",
-      "linkState": "Publisher returned HTTP 403 to automated fetch; link status not resolved"
+      "checkedAt": "2026-12-17",
+      "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
       "title": "Shared improvement is not interchangeability.",
@@ -208,8 +208,8 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-14",
-      "linkState": "Publisher article returned HTTP 200"
+      "checkedAt": "2026-12-17",
+      "linkState": "Publisher URL returned HTTP 200"
     }
   ],
   "activities": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-16",
-  "featuredActivityId": "small-silly-mark"
+  "activityEditionDate": "2026-12-17",
+  "featuredActivityId": "music-or-silence"
 }
