@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:28:25.068Z",
-  "lastResearchDate": "2026-12-17",
+  "updatedAt": "2026-12-18T02:39:59.983Z",
+  "lastResearchDate": "2026-12-18",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A newly indexed survey of 200 public mental health clinicians in New South Wales found that fewer than 1 in 10 rated themselves competent to provide cognitive or behavioral therapy for Tourette syndrome. This measures self-reported readiness in one workforce, not actual care quality or treatment outcomes.",
+  "latestSummary": "Two papers entered PubMed. An MRI classifier was tested within a small, balanced sample, and a second study was in rats and cells. A simple calculation shows why a promising MRI score may still produce many false alarms when Tourette is less common in the group being tested. This is not a validated diagnostic test. A parent-support app trial record was also updated, with no results posted.",
   "timeline": [
+    {
+      "date": "2026-12-18",
+      "title": "What a promising MRI score doesn’t tell us",
+      "type": "Newly indexed studies and illustrative calculation",
+      "summary": "Two papers entered PubMed. An MRI classifier was tested within a small, balanced sample, and a second study was in rats and cells. A simple calculation shows why a promising MRI score may still produce many false alarms when Tourette is less common in the group being tested. This is not a validated diagnostic test. A parent-support app trial record was also updated, with no results posted.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-18/report.md"
+    },
     {
       "date": "2026-12-17",
       "title": "How ready do clinicians feel to care for Tourette syndrome?",
@@ -275,6 +282,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-17",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-18",
+  "featuredActivityId": "notice-one-thing"
 }
