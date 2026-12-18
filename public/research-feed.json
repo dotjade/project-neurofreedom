@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:39:59.983Z",
+  "updatedAt": "2026-12-18T02:41:38.294Z",
   "lastResearchDate": "2026-12-18",
   "cadence": "Daily scheduled review; publication follows verified work.",
   "latestSummary": "Two papers entered PubMed. An MRI classifier was tested within a small, balanced sample, and a second study was in rats and cells. A simple calculation shows why a promising MRI score may still produce many false alarms when Tourette is less common in the group being tested. This is not a validated diagnostic test. A parent-support app trial record was also updated, with no results posted.",
@@ -172,13 +172,6 @@
       "type": "Published model comparison and limited scan",
       "summary": "In two older studies, worse day-to-day impact was linked to worse sleep after narrowing the analysis, but the link was less certain when all factors were included. Sleep still needs its own measure. No new result was verified in the limited scan.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-17/report.md"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Daily-life measures need their own checks.",
-      "type": "Published measurement audit and limited scan",
-      "summary": "Three older studies clarified why pain, sleep and participation need separate measures. None established that the scores can be compared across ages and tic severity. No new primary result was verified in the limited scan.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-16/report.md"
     }
   ],
   "findings": [
