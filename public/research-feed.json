@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:41:38.294Z",
-  "lastResearchDate": "2026-12-18",
+  "updatedAt": "2026-12-19T02:55:32.150Z",
+  "lastResearchDate": "2026-12-19",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "Two papers entered PubMed. An MRI classifier was tested within a small, balanced sample, and a second study was in rats and cells. A simple calculation shows why a promising MRI score may still produce many false alarms when Tourette is less common in the group being tested. This is not a validated diagnostic test. A parent-support app trial record was also updated, with no results posted.",
+  "latestSummary": "A UK survey illustrates why a referral is not the same as reaching care. Of 127 respondents, 100 reported a referral for tics and 89 reported attending a secondary-care visit by the survey. The survey cannot tell us what happened later or whether anyone completed treatment. Today's bounded scan found no qualifying newly indexed study or numerical trial result.",
   "timeline": [
+    {
+      "date": "2026-12-19",
+      "title": "What a referral count leaves out",
+      "type": "Evidence check and comparison of care measures",
+      "summary": "A UK survey illustrates why a referral is not the same as reaching care. Of 127 respondents, 100 reported a referral for tics and 89 reported attending a secondary-care visit by the survey. The survey cannot tell us what happened later or whether anyone completed treatment. Today's bounded scan found no qualifying newly indexed study or numerical trial result.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-19/report.md"
+    },
     {
       "date": "2026-12-18",
       "title": "What a promising MRI score doesn’t tell us",
@@ -165,13 +172,6 @@
       "type": "Historical safety audit and limited scan",
       "summary": "A small adult online tic therapy pilot reported no serious events, but that does not rule out uncommon harms. Both the pilot and a separate randomized trial exclude tics posing an urgent risk of injury. No new primary result was verified in the limited scan.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-18/report.md"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Sleep deserves its own measure.",
-      "type": "Published model comparison and limited scan",
-      "summary": "In two older studies, worse day-to-day impact was linked to worse sleep after narrowing the analysis, but the link was less certain when all factors were included. Sleep still needs its own measure. No new result was verified in the limited scan.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-17/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-18",
-  "featuredActivityId": "notice-one-thing"
+  "activityEditionDate": "2026-12-19",
+  "featuredActivityId": "music-or-silence"
 }
