@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:55:32.150Z",
-  "lastResearchDate": "2026-12-19",
+  "updatedAt": "2026-12-20T03:13:51.808Z",
+  "lastResearchDate": "2026-12-20",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A UK survey illustrates why a referral is not the same as reaching care. Of 127 respondents, 100 reported a referral for tics and 89 reported attending a secondary-care visit by the survey. The survey cannot tell us what happened later or whether anyone completed treatment. Today's bounded scan found no qualifying newly indexed study or numerical trial result.",
+  "latestSummary": "In Massachusetts insurance records, the average age at a qualifying visit was 11 for a Tourette code and 8 for a provisional tic disorder code. Those were different groups, not the same children followed for three years. A separate Danish study measured time from first tics to diagnosis directly. Today's scan found no new study or trial result that changes this picture.",
   "timeline": [
+    {
+      "date": "2026-12-20",
+      "title": "A diagnosis code is not a stopwatch",
+      "type": "Evidence check and comparison of diagnosis measures",
+      "summary": "In Massachusetts insurance records, the average age at a qualifying visit was 11 for a Tourette code and 8 for a provisional tic disorder code. Those were different groups, not the same children followed for three years. A separate Danish study measured time from first tics to diagnosis directly. Today's scan found no new study or trial result that changes this picture.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-20/report.md"
+    },
     {
       "date": "2026-12-19",
       "title": "What a referral count leaves out",
@@ -165,13 +172,6 @@
       "type": "Historical evidence comparison and limited scan",
       "summary": "A Swedish registry study records long-term neck disorders, while a questionnaire measures recent self-reported burden. Neither estimates near-term injury for adults excluded from an online tic therapy study because they needed urgent care. The limited scan found no qualifying new result.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-19/report.md"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "What zero reported serious events can tell us",
-      "type": "Historical safety audit and limited scan",
-      "summary": "A small adult online tic therapy pilot reported no serious events, but that does not rule out uncommon harms. Both the pilot and a separate randomized trial exclude tics posing an urgent risk of injury. No new primary result was verified in the limited scan.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-18/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-19",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-20",
+  "featuredActivityId": "rest-or-leave"
 }
