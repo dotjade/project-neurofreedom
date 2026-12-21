@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:13:51.808Z",
-  "lastResearchDate": "2026-12-20",
+  "updatedAt": "2026-12-21T02:45:09.545Z",
+  "lastResearchDate": "2026-12-21",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "In Massachusetts insurance records, the average age at a qualifying visit was 11 for a Tourette code and 8 for a provisional tic disorder code. Those were different groups, not the same children followed for three years. A separate Danish study measured time from first tics to diagnosis directly. Today's scan found no new study or trial result that changes this picture.",
+  "latestSummary": "A small UK children’s service reported that six of ten group starters finished therapy and seven were discharged. The totals show that at least one discharged child did not finish, but not why. Education also counted as support before therapy began. Today’s limited scan found no new indexed paper or trial update.",
   "timeline": [
+    {
+      "date": "2026-12-21",
+      "title": "Leaving care is not the same as finishing therapy",
+      "type": "Evidence scan and care-pathway analysis",
+      "summary": "A small UK children’s service reported that six of ten group starters finished therapy and seven were discharged. The totals show that at least one discharged child did not finish, but not why. Education also counted as support before therapy began. Today’s limited scan found no new indexed paper or trial update.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-21/report.md"
+    },
     {
       "date": "2026-12-20",
       "title": "A diagnosis code is not a stopwatch",
@@ -165,13 +172,6 @@
       "type": "Historical measurement comparison and limited scan",
       "summary": "A past clinic study counted emergency visits and hospital stays, while a separate interview counted recently reported behaviors, including some without visible injury. Neither predicts near-term injury. The limited scan found no qualifying new result.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-20/report.md"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Three different questions about tic-related harm",
-      "type": "Historical evidence comparison and limited scan",
-      "summary": "A Swedish registry study records long-term neck disorders, while a questionnaire measures recent self-reported burden. Neither estimates near-term injury for adults excluded from an online tic therapy study because they needed urgent care. The limited scan found no qualifying new result.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-19/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-20",
-  "featuredActivityId": "rest-or-leave"
+  "activityEditionDate": "2026-12-21",
+  "featuredActivityId": "notice-one-thing"
 }
