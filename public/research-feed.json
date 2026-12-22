@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:45:09.545Z",
-  "lastResearchDate": "2026-12-21",
+  "updatedAt": "2026-12-22T03:13:24.362Z",
+  "lastResearchDate": "2026-12-22",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A small UK children’s service reported that six of ten group starters finished therapy and seven were discharged. The totals show that at least one discharged child did not finish, but not why. Education also counted as support before therapy began. Today’s limited scan found no new indexed paper or trial update.",
+  "latestSummary": "One registry record matched Tourette syndrome by keyword, but its eligibility rules and main outcomes concern other movement disorders. An older Tourette-specific record shows the difference: it requires a Tourette diagnosis and plans to measure tic severity. Neither record posted results. The limited search found no new indexed paper.",
   "timeline": [
+    {
+      "date": "2026-12-22",
+      "title": "A trial keyword is not an eligibility rule",
+      "type": "Evidence scan and trial scope check",
+      "summary": "One registry record matched Tourette syndrome by keyword, but its eligibility rules and main outcomes concern other movement disorders. An older Tourette-specific record shows the difference: it requires a Tourette diagnosis and plans to measure tic severity. Neither record posted results. The limited search found no new indexed paper.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-22/report.md"
+    },
     {
       "date": "2026-12-21",
       "title": "Leaving care is not the same as finishing therapy",
@@ -165,13 +172,6 @@
       "type": "New pediatric assessment study and limited scan",
       "summary": "A new study asked 19 occupational therapists which daily activities matter when assessing children with tic disorders. Their ratings help identify relevant questions, but do not show whether children’s scores can reliably detect change. No newer trial result or safety warning was verified in the limited scan.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-21/report.md"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Injury and urgent care are different measures.",
-      "type": "Historical measurement comparison and limited scan",
-      "summary": "A past clinic study counted emergency visits and hospital stays, while a separate interview counted recently reported behaviors, including some without visible injury. Neither predicts near-term injury. The limited scan found no qualifying new result.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-20/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-21",
-  "featuredActivityId": "notice-one-thing"
+  "activityEditionDate": "2026-12-22",
+  "featuredActivityId": "music-or-silence"
 }
