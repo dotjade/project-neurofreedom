@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:13:24.362Z",
-  "lastResearchDate": "2026-12-22",
+  "updatedAt": "2026-12-23T03:09:06.985Z",
+  "lastResearchDate": "2026-12-23",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "One registry record matched Tourette syndrome by keyword, but its eligibility rules and main outcomes concern other movement disorders. An older Tourette-specific record shows the difference: it requires a Tourette diagnosis and plans to measure tic severity. Neither record posted results. The limited search found no new indexed paper.",
+  "latestSummary": "An updated three-year ecopipam safety study includes 120 participants and has no posted results. It enrolls people who previously benefited from the drug, without a comparison group. In the linked earlier trial, 90 of 167 younger participants and 14 of 49 adults reached randomization. Those proportions are not response rates. Long-term safety and benefit after treatment stops remain uncertain.",
   "timeline": [
+    {
+      "date": "2026-12-23",
+      "title": "Longer safety follow-up is not the same as a cure",
+      "type": "Trial update and study design comparison",
+      "summary": "An updated three-year ecopipam safety study includes 120 participants and has no posted results. It enrolls people who previously benefited from the drug, without a comparison group. In the linked earlier trial, 90 of 167 younger participants and 14 of 49 adults reached randomization. Those proportions are not response rates. Long-term safety and benefit after treatment stops remain uncertain.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-23/report.md"
+    },
     {
       "date": "2026-12-22",
       "title": "A trial keyword is not an eligibility rule",
@@ -165,13 +172,6 @@
       "type": "Historical registry comparison and limited scan",
       "summary": "Two older registry studies tracked serious transport injuries or deaths and traumatic brain injuries. Neither measured whether a tic caused the injury or estimated short-term risk in adults with severe active tics. The limited scan found no qualifying new result.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-22/report.md"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Which daily activities should a tic assessment ask about?",
-      "type": "New pediatric assessment study and limited scan",
-      "summary": "A new study asked 19 occupational therapists which daily activities matter when assessing children with tic disorders. Their ratings help identify relevant questions, but do not show whether children’s scores can reliably detect change. No newer trial result or safety warning was verified in the limited scan.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-21/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-22",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-23",
+  "featuredActivityId": "rest-or-leave"
 }
