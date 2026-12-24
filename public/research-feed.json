@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T03:09:06.985Z",
-  "lastResearchDate": "2026-12-23",
+  "updatedAt": "2026-12-24T03:20:33.791Z",
+  "lastResearchDate": "2026-12-24",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "An updated three-year ecopipam safety study includes 120 participants and has no posted results. It enrolls people who previously benefited from the drug, without a comparison group. In the linked earlier trial, 90 of 167 younger participants and 14 of 49 adults reached randomization. Those proportions are not response rates. Long-term safety and benefit after treatment stops remain uncertain.",
+  "latestSummary": "A Norwegian adult tic-therapy pilot reported 41 referrals, 26 group starters and 25 group completers. Only 19 of the 26 had a measured tic score at one year. From those totals, six or seven completers lacked that score. Finishing therapy is not the same as measuring lasting benefit, and referral, treatment start and improvement are separate outcomes.",
   "timeline": [
+    {
+      "date": "2026-12-24",
+      "title": "Finishing adult tic therapy is not the same as measuring its lasting effect",
+      "type": "Adult care pathway and aggregate analysis",
+      "summary": "A Norwegian adult tic-therapy pilot reported 41 referrals, 26 group starters and 25 group completers. Only 19 of the 26 had a measured tic score at one year. From those totals, six or seven completers lacked that score. Finishing therapy is not the same as measuring lasting benefit, and referral, treatment start and improvement are separate outcomes.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-24/report.md"
+    },
     {
       "date": "2026-12-23",
       "title": "Longer safety follow-up is not the same as a cure",
@@ -165,13 +172,6 @@
       "type": "Primary pediatric study and accuracy audit",
       "summary": "One newly indexed study compared blood markers in children with tic disorders and healthy controls. Its accuracy looked high in that small sample, but one reported rate does not match the stated control count. This is not a validated diagnostic test.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-23/report.md"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "What can injury registries tell us?",
-      "type": "Historical registry comparison and limited scan",
-      "summary": "Two older registry studies tracked serious transport injuries or deaths and traumatic brain injuries. Neither measured whether a tic caused the injury or estimated short-term risk in adults with severe active tics. The limited scan found no qualifying new result.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-22/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-23",
-  "featuredActivityId": "rest-or-leave"
+  "activityEditionDate": "2026-12-24",
+  "featuredActivityId": "small-silly-mark"
 }
