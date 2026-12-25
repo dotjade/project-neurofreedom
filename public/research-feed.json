@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:20:33.791Z",
-  "lastResearchDate": "2026-12-24",
+  "updatedAt": "2026-12-25T03:12:54.965Z",
+  "lastResearchDate": "2026-12-25",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A Norwegian adult tic-therapy pilot reported 41 referrals, 26 group starters and 25 group completers. Only 19 of the 26 had a measured tic score at one year. From those totals, six or seven completers lacked that score. Finishing therapy is not the same as measuring lasting benefit, and referral, treatment start and improvement are separate outcomes.",
+  "latestSummary": "In a childhood-to-early-adulthood follow-up, 15 of 46 participants reported no tics in the preceding week. Eighteen of 64 eligible people were not assessed, so even that single-week proportion is uncertain for the full group. A separate adult clinic series documents worsening after years of recalled improvement, but selects people for that very outcome. Neither study establishes how often lasting, treatment-free remission occurs.",
   "timeline": [
+    {
+      "date": "2026-12-25",
+      "title": "A tic-free week does not establish lasting remission",
+      "type": "Longitudinal endpoint and missingness analysis",
+      "summary": "In a childhood-to-early-adulthood follow-up, 15 of 46 participants reported no tics in the preceding week. Eighteen of 64 eligible people were not assessed, so even that single-week proportion is uncertain for the full group. A separate adult clinic series documents worsening after years of recalled improvement, but selects people for that very outcome. Neither study establishes how often lasting, treatment-free remission occurs.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-25/report.md"
+    },
     {
       "date": "2026-12-24",
       "title": "Finishing adult tic therapy is not the same as measuring its lasting effect",
@@ -165,13 +172,6 @@
       "type": "Historical study and survey comparison",
       "summary": "A clinic study and an Australian survey counted different kinds of tic-related harm. Neither can tell us the short-term injury risk for adults with severe active tics. Three existing study records were updated, with no results posted.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-24/report.md"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Check the counts behind a blood test",
-      "type": "Primary pediatric study and accuracy audit",
-      "summary": "One newly indexed study compared blood markers in children with tic disorders and healthy controls. Its accuracy looked high in that small sample, but one reported rate does not match the stated control count. This is not a validated diagnostic test.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-23/report.md"
     }
   ],
   "findings": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-24",
-  "featuredActivityId": "small-silly-mark"
+  "activityEditionDate": "2026-12-25",
+  "featuredActivityId": "music-or-silence"
 }
