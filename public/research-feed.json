@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T03:12:54.965Z",
-  "lastResearchDate": "2026-12-25",
+  "updatedAt": "2026-12-26T03:22:00.843Z",
+  "lastResearchDate": "2026-12-26",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "In a childhood-to-early-adulthood follow-up, 15 of 46 participants reported no tics in the preceding week. Eighteen of 64 eligible people were not assessed, so even that single-week proportion is uncertain for the full group. A separate adult clinic series documents worsening after years of recalled improvement, but selects people for that very outcome. Neither study establishes how often lasting, treatment-free remission occurs.",
+  "latestSummary": "In a Danish follow-up, 19.6% of 107 participants whose tic severity improved had worse tic-related impairment, even though the group improved on average. The published table cannot isolate the adult improvers with worsening impairment. An adult follow-up also shows that some people who recall improved tics still experience difficulties. Research on lasting relief needs to measure tic severity and daily life together, not treat one as a substitute for the other.",
   "timeline": [
+    {
+      "date": "2026-12-26",
+      "title": "Fewer tics do not always mean less impairment",
+      "type": "Longitudinal paired-outcome and aggregate bounds analysis",
+      "summary": "In a Danish follow-up, 19.6% of 107 participants whose tic severity improved had worse tic-related impairment, even though the group improved on average. The published table cannot isolate the adult improvers with worsening impairment. An adult follow-up also shows that some people who recall improved tics still experience difficulties. Research on lasting relief needs to measure tic severity and daily life together, not treat one as a substitute for the other.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-26/report.md"
+    },
     {
       "date": "2026-12-25",
       "title": "A tic-free week does not establish lasting remission",
@@ -165,13 +172,6 @@
       "type": "Historical interview comparison and aggregate analysis",
       "summary": "Taking part and feeling present are not the same. We compared two older interview studies and found that published totals cannot show exactly who experienced both. Two newly indexed reviews and two trial updates provided no new primary results.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-25/report.md"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "What counts as a tic-related injury?",
-      "type": "Historical study and survey comparison",
-      "summary": "A clinic study and an Australian survey counted different kinds of tic-related harm. Neither can tell us the short-term injury risk for adults with severe active tics. Three existing study records were updated, with no results posted.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-24/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-26",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-26",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-26",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,8 +208,8 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-17",
-      "linkState": "Publisher URL returned HTTP 200"
+      "checkedAt": "2026-12-26",
+      "linkState": "Publisher request returned HTTP 503; not verified broken"
     }
   ],
   "activities": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-25",
-  "featuredActivityId": "music-or-silence"
+  "activityEditionDate": "2026-12-26",
+  "featuredActivityId": "small-silly-mark"
 }
