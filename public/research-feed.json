@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:57:13.551Z",
-  "lastResearchDate": "2026-12-27",
+  "updatedAt": "2026-12-28T03:02:01.327Z",
+  "lastResearchDate": "2026-12-28",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "In a behavioral therapy trial of 122 older teens and adults, tic scores improved more than with supportive therapy, but broader self-reported functioning did not show the same clear advantage. A new check of rounded statistics suggests the parenting-role result reflects much less information than the headline trial size. Only one person had complete parenting-role data at longer follow-up. Lasting relief research needs to track everyday outcomes for everyone, not just people who respond early.",
+  "latestSummary": "A preliminary 2023 adult study found associations between reported lifetime stress severity and both tic severity and quality-of-life difficulty. A new mathematical check shows that those associations cannot tell us whether tic severity and quality of life track each other. The related two-year Vanderbilt study has no posted results yet. We need repeated joint measurements before drawing conclusions about lasting changes or the effects of stress.",
   "timeline": [
+    {
+      "date": "2026-12-28",
+      "title": "Stress and daily burden: two associations are not one outcome",
+      "type": "Historical conference findings, registry and conditional mathematical check",
+      "summary": "A preliminary 2023 adult study found associations between reported lifetime stress severity and both tic severity and quality-of-life difficulty. A new mathematical check shows that those associations cannot tell us whether tic severity and quality of life track each other. The related two-year Vanderbilt study has no posted results yet. We need repeated joint measurements before drawing conclusions about lasting changes or the effects of stress.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-28/report.md"
+    },
     {
       "date": "2026-12-27",
       "title": "A large trial can have a smaller functional-outcome sample",
@@ -165,13 +172,6 @@
       "type": "Cohort accounting and evidence scan",
       "summary": "Two reports on tic measurement and stimulation settings draw on existing trials, not new groups. A newly indexed study found exploratory similarities in blood samples from separate tic and allergy groups, but no shared genes passed its adjusted cutoff.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-27/report.md"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Opportunities people do not pursue",
-      "type": "Historical survey comparison and evidence scan",
-      "summary": "Work status can miss opportunities someone chose not to pursue. Two older surveys asked different questions, so their percentages cannot be combined. The new scan found a preclinical study and a stimulation letter whose results we could not verify.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-26/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,7 +208,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "linkState": "Publisher request returned HTTP 503; not verified broken"
     }
   ],
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-27",
+  "activityEditionDate": "2026-12-28",
   "featuredActivityId": "rest-or-leave"
 }
