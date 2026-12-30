@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:45:16.252Z",
-  "lastResearchDate": "2026-12-29",
+  "updatedAt": "2026-12-30T03:12:11.513Z",
+  "lastResearchDate": "2026-12-30",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A study of adult men found an association between childhood adversity and remembered worst-ever tics. Excluding people whose worst tics came before their first adversity did not establish that every remaining exposure preceded the peak. A newly indexed pediatric study also found inflammatory and microbial associations, but the sequencing sample was very small. Three updated registry records have no posted results. Neither study establishes a cause or a treatment.",
+  "latestSummary": "A closer look at the pediatric microbiome study shows that 28 samples were initially sequenced, but only 16 were analyzed in the main comparison. The initial 28 did not show a significant group difference. In the retained group, the published statistics imply no overlap in measured IgE or eosinophil levels between cases and controls. We cannot separate microbial associations from inflammation with these data. A newly registered study will examine pain across ages, with no results yet.",
   "timeline": [
+    {
+      "date": "2026-12-30",
+      "title": "Can gut bacteria and inflammation be separated in tic research?",
+      "type": "Peer-reviewed case-control study, aggregate overlap audit and registry scan",
+      "summary": "A closer look at the pediatric microbiome study shows that 28 samples were initially sequenced, but only 16 were analyzed in the main comparison. The initial 28 did not show a significant group difference. In the retained group, the published statistics imply no overlap in measured IgE or eosinophil levels between cases and controls. We cannot separate microbial associations from inflammation with these data. A newly registered study will examine pain across ages, with no results yet.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-30/report.md"
+    },
     {
       "date": "2026-12-29",
       "title": "Timing matters when investigating causes of severe tics",
@@ -165,13 +172,6 @@
       "type": "Randomized crossover trial and protocol check",
       "summary": "A small UK trial in adults with severe, treatment-resistant Tourette syndrome found lower tic scores with brain stimulation on than off over two-week periods. It did not establish long-term benefit or safety.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-29/report.md"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "When the same count can mean different things",
-      "type": "Registry score audit and evidence scan",
-      "summary": "A small brain stimulation report and a likely matching trial record give the same headline count, but the trial record’s score labels and values conflict. A pediatric study correction clarifies that its findings show associations, not predictions.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-28/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-30",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,8 +208,8 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-29",
-      "linkState": "Publisher request returned HTTP 503; not verified broken"
+      "checkedAt": "2026-12-30",
+      "linkState": "Publisher returned HTTP 200"
     }
   ],
   "activities": [
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-29",
+  "activityEditionDate": "2026-12-30",
   "featuredActivityId": "rest-or-leave"
 }
