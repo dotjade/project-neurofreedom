@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:12:11.513Z",
-  "lastResearchDate": "2026-12-30",
+  "updatedAt": "2026-12-31T03:08:17.305Z",
+  "lastResearchDate": "2026-12-31",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A closer look at the pediatric microbiome study shows that 28 samples were initially sequenced, but only 16 were analyzed in the main comparison. The initial 28 did not show a significant group difference. In the retained group, the published statistics imply no overlap in measured IgE or eosinophil levels between cases and controls. We cannot separate microbial associations from inflammation with these data. A newly registered study will examine pain across ages, with no results yet.",
+  "latestSummary": "A study of 103 children and adults with tic disorders reported substantial improvement during a brief clinic trial and at later visits. Of the 60 people who reached a low tic score, 25 later crossed above that threshold. In the attendance records, 59 of 102 had not returned for at least 180 days. The study is encouraging but uncontrolled, and does not establish lasting improvement after practice ends. An earlier eight-child study also reports inconsistent score averages. No new indexed paper or trial result appeared in today's bounded scan.",
   "timeline": [
+    {
+      "date": "2026-12-31",
+      "title": "Does relief at a clinic visit mean lasting remission?",
+      "type": "Primary retrospective cohort, aggregate denominator audit and registry scan",
+      "summary": "A study of 103 children and adults with tic disorders reported substantial improvement during a brief clinic trial and at later visits. Of the 60 people who reached a low tic score, 25 later crossed above that threshold. In the attendance records, 59 of 102 had not returned for at least 180 days. The study is encouraging but uncontrolled, and does not establish lasting improvement after practice ends. An earlier eight-child study also reports inconsistent score averages. No new indexed paper or trial result appeared in today's bounded scan.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-31/report.md"
+    },
     {
       "date": "2026-12-30",
       "title": "Can gut bacteria and inflammation be separated in tic research?",
@@ -165,13 +172,6 @@
       "type": "Evidence scan and protocol check",
       "summary": "No new primary study or material safety finding was verified in this search. A protocol check confirmed that the recent UK stimulation trial tested tic severity under masking, but scheduled quality-of-life questionnaires before surgery and after open adjustment.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-30/report.md"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "What a masked stimulation trial found",
-      "type": "Randomized crossover trial and protocol check",
-      "summary": "A small UK trial in adults with severe, treatment-resistant Tourette syndrome found lower tic scores with brain stimulation on than off over two-week periods. It did not establish long-term benefit or safety.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-29/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,7 +208,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "linkState": "Publisher returned HTTP 200"
     }
   ],
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-30",
+  "activityEditionDate": "2026-12-31",
   "featuredActivityId": "rest-or-leave"
 }
