@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-01",
+  "not_clinical_protocol": true,
+  "gates": [
+    {
+      "track": "trajectory H19",
+      "owner": "public evidence review only",
+      "due": "2027-01-06",
+      "output": "Source-linked trajectory cohort and outcome compatibility matrix or a verified missing-input report",
+      "advance": "Independent prospective added predictive value, comparable baseline and longitudinal ascertainment, adult persistence represented",
+      "pause": "No compatible linked aggregate outcome or validated predictor; record missing quantities and wait for new input",
+      "achieved": "No externally validated predictor; prior natural history and ascertainment audits completed"
+    },
+    {
+      "track": "function H18",
+      "owner": "public evidence review only",
+      "due": "2027-03-31",
+      "output": "One independent patient-important outcome/harms appraisal, with actual outcome-specific denominators",
+      "advance": "Direct comparable symptom-plus-function and harm estimates, or a justified strategy contrast",
+      "pause": "No compatible outcomes or only selected/missing follow-up; do not manufacture joint estimates",
+      "achieved": "Published aggregate and cohort accounting; no mechanism-based matching"
+    },
+    {
+      "track": "mechanism H13 (conditional)",
+      "owner": "public evidence review only",
+      "due": "2027-01-31",
+      "output": "Reconcile model allocation, controls, endpoint timing, movement specificity and interaction evidence in the December preclinical lead",
+      "advance": "Selective effect and causal discriminants supported by independent validated evidence",
+      "pause": "Missing comparator/behavioral measure, nonspecific movement or correlation only; preserve negative result",
+      "achieved": "Signal-only abstract reviewed; full-paper check pending"
+    },
+    {
+      "track": "independent validation gate",
+      "due": "2027-04-08",
+      "output": "Governed reproduction feasibility decision; no request or experiment without authorization",
+      "advance": "Qualified accountable lead, lawful compatible data, independent scientific and ethics review, realistic replication",
+      "pause": "Any prerequisite missing",
+      "achieved": "Not passed"
+    },
+    {
+      "track": "translation investment gate",
+      "due": "2027-10-08",
+      "output": "Written advance/revise/stop case, actual results and unresolved risks",
+      "advance": "Replicable selective effect, meaningful benefit and safety, lawful qualified sponsor and governance",
+      "pause": "No credible net benefit, replication or clinical governance",
+      "achieved": "Not passed"
+    }
+  ]
+}

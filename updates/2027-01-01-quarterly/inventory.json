@@ -1,0 +1,477 @@
+{
+  "base": "ceddaafa6b2a25ed38b11947038251617cf9d87d",
+  "elapsed_days_since_charter": 85,
+  "daily_paths": 77,
+  "separate_weekly_syntheses": 8,
+  "monthly_reports": 3,
+  "analysis_top_level_dirs": 44,
+  "missing_daily_dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "daily": [
+    {
+      "path": "updates/2026-10-09-evidence-scan.md",
+      "git_blob": "7b0f4d643200086d9ec6ea21ba64faabbec10887"
+    },
+    {
+      "path": "updates/2026-10-10-evidence-scan.md",
+      "git_blob": "7b9121b088095ba30d95314a4c3f62bd2a1b599c"
+    },
+    {
+      "path": "updates/2026-10-11-evidence-scan.md",
+      "git_blob": "acd0e7bbb56ab869df3318812105c64d017d2c0e"
+    },
+    {
+      "path": "updates/2026-10-12-evidence-scan.md",
+      "git_blob": "1d0ebe874bda4269096cab1ac4e147c69bf8333f"
+    },
+    {
+      "path": "updates/2026-10-13-evidence-scan.md",
+      "git_blob": "4d2234cc7fac235350dcf0c74447a84919fedf87"
+    },
+    {
+      "path": "updates/2026-10-14/report.md",
+      "git_blob": "993b2c7b43522ad1690e2a129543debcd533b626"
+    },
+    {
+      "path": "updates/2026-10-15/report.md",
+      "git_blob": "61b2cf1f6f345bbdd115a9dc0348a6b3c07face8"
+    },
+    {
+      "path": "updates/2026-10-16/report.md",
+      "git_blob": "25247cc79c5890c860c1e96a6735c3d91fd738a4"
+    },
+    {
+      "path": "updates/2026-10-17/report.md",
+      "git_blob": "8e6a6314ec29cc3bab22185334944cf829b0e6b5"
+    },
+    {
+      "path": "updates/2026-10-18/report.md",
+      "git_blob": "0fc01c625f47792636a06ec00b4bb4ccc7f7e7ca"
+    },
+    {
+      "path": "updates/2026-10-19/report.md",
+      "git_blob": "c88bb36fa4cb5bf6838ae82636d94f0140564a7f"
+    },
+    {
+      "path": "updates/2026-10-20/report.md",
+      "git_blob": "663a943e06c0c58e8dcf5a28c7646753adfa8369"
+    },
+    {
+      "path": "updates/2026-10-21/report.md",
+      "git_blob": "e92b7cbc009f4e04eafaa8338c9391fc24c3aca5"
+    },
+    {
+      "path": "updates/2026-10-22/report.md",
+      "git_blob": "8c1b94c2eb622d49420cf3dbad5cde46b34f0051"
+    },
+    {
+      "path": "updates/2026-10-23/report.md",
+      "git_blob": "2a0b4ff312d29f15bc858f4ad2cf6eefc981c160"
+    },
+    {
+      "path": "updates/2026-10-24/report.md",
+      "git_blob": "a3ac1038d3fb123b3ff06578b39d5ea3dd77fea5"
+    },
+    {
+      "path": "updates/2026-10-25/report.md",
+      "git_blob": "7217488c2ca757bb25f99aa45ee277e71595995b"
+    },
+    {
+      "path": "updates/2026-10-26/report.md",
+      "git_blob": "2475f546ec62a8b7ca5c3d2015af8afb14f79a18"
+    },
+    {
+      "path": "updates/2026-10-27/report.md",
+      "git_blob": "a66889934fcae33ca401f1b5b289a2c5a1e8c00b"
+    },
+    {
+      "path": "updates/2026-10-28/report.md",
+      "git_blob": "f80ec38fe346bbaa3ad87b0eb51bedce32e1626f"
+    },
+    {
+      "path": "updates/2026-10-29/report.md",
+      "git_blob": "9471abd4117e03ebc5ae7969bb58a9e1bc43a96a"
+    },
+    {
+      "path": "updates/2026-10-30/report.md",
+      "git_blob": "5a3a1eb4141eb881ff879ea537d63d0083199530"
+    },
+    {
+      "path": "updates/2026-10-31/report.md",
+      "git_blob": "36f4114423e49e0599974455a915e84c9ca36ea6"
+    },
+    {
+      "path": "updates/2026-11-01/report.md",
+      "git_blob": "d19cc5f3d4216292ec46aa8da6ca6a7e431ad875"
+    },
+    {
+      "path": "updates/2026-11-02/report.md",
+      "git_blob": "2e17094ccc08b46c7e8316e638471218e373ee88"
+    },
+    {
+      "path": "updates/2026-11-03/report.md",
+      "git_blob": "86729b554aa4a36bca0b02947d190ae9e6d6ad61"
+    },
+    {
+      "path": "updates/2026-11-04/report.md",
+      "git_blob": "a5f02678ca68e163cc848f2bfcb86f68f7090c14"
+    },
+    {
+      "path": "updates/2026-11-05/report.md",
+      "git_blob": "534cac6632d89a1563c3823415513d0c84225f58"
+    },
+    {
+      "path": "updates/2026-11-06/report.md",
+      "git_blob": "03251db114f36d59e5b9c954f358c22fc7468597"
+    },
+    {
+      "path": "updates/2026-11-07/report.md",
+      "git_blob": "ef38cf3a75b436cff27ea2aebe0c31d36058cc9e"
+    },
+    {
+      "path": "updates/2026-11-08/report.md",
+      "git_blob": "a4ac50fd82a870854fca93baab1e30786320a6b9"
+    },
+    {
+      "path": "updates/2026-11-09/report.md",
+      "git_blob": "582b64337932bbdc371db3087e4829cbfd7f515b"
+    },
+    {
+      "path": "updates/2026-11-10/report.md",
+      "git_blob": "687fac20c634d2b14d829276e26c13b62bf2b1c9"
+    },
+    {
+      "path": "updates/2026-11-11/report.md",
+      "git_blob": "3faf9c80daf647fc6a24c019aae509892729ddd5"
+    },
+    {
+      "path": "updates/2026-11-12/report.md",
+      "git_blob": "51e71d6754c10f9c3b46d2203a5b3c41758178b4"
+    },
+    {
+      "path": "updates/2026-11-13/report.md",
+      "git_blob": "310d3a66d5d125f0be56e013d92accaf9b564b72"
+    },
+    {
+      "path": "updates/2026-11-14/report.md",
+      "git_blob": "a2deec0ed978b2850b819e7d33f99ea56acb46ab"
+    },
+    {
+      "path": "updates/2026-11-15/report.md",
+      "git_blob": "eb4291046e7792fdd7a7cc3d4713aec6a4212492"
+    },
+    {
+      "path": "updates/2026-11-16/report.md",
+      "git_blob": "f1e47e06f4104bd37ca49e570f4a910285a3588e"
+    },
+    {
+      "path": "updates/2026-11-17/report.md",
+      "git_blob": "d0fdf72e2564695e83d2c7b9981824fd77dd7bab"
+    },
+    {
+      "path": "updates/2026-11-18/report.md",
+      "git_blob": "727608f0a608e16876b54be2ce03226f132bad5d"
+    },
+    {
+      "path": "updates/2026-11-19/report.md",
+      "git_blob": "fb8f9a14bc368dcbc987c54663ff953f61030ccf"
+    },
+    {
+      "path": "updates/2026-11-20/report.md",
+      "git_blob": "a542bda79ea5c03986cecb4e26b7b004e1502408"
+    },
+    {
+      "path": "updates/2026-11-21/report.md",
+      "git_blob": "1d4ce857815d76b7132e0e0218c1d64e5f3817f5"
+    },
+    {
+      "path": "updates/2026-11-22/report.md",
+      "git_blob": "78c90a0425e5e7d22dad0093b7b076e1dca96ac1"
+    },
+    {
+      "path": "updates/2026-11-23/report.md",
+      "git_blob": "ad6fda1fb80f7b8f020141290f2e864ef1559701"
+    },
+    {
+      "path": "updates/2026-11-24/report.md",
+      "git_blob": "9c39fafdf04cd0a10955cd61218b7463c18c98ed"
+    },
+    {
+      "path": "updates/2026-11-25/report.md",
+      "git_blob": "c4816593de1863c66a8e559c227bf4faeabef633"
+    },
+    {
+      "path": "updates/2026-11-26/report.md",
+      "git_blob": "c2af8d5dfcc1597a622e0af522917d2d8660c0e8"
+    },
+    {
+      "path": "updates/2026-11-27/report.md",
+      "git_blob": "5583edc1b6be5c708427596569d627ba18d372a5"
+    },
+    {
+      "path": "updates/2026-11-28/report.md",
+      "git_blob": "18e4e6efbf798073637b3bfa59fcbf8e6db58e3b"
+    },
+    {
+      "path": "updates/2026-11-29/report.md",
+      "git_blob": "96c616e7a01b82135bb862c0b0d4c4a5a22996fb"
+    },
+    {
+      "path": "updates/2026-11-30/report.md",
+      "git_blob": "4a1d7571257b082c35506ef341b3f9e9385e8430"
+    },
+    {
+      "path": "updates/2026-12-01/report.md",
+      "git_blob": "80be263d769a8c31b58f088c2f59031c1cfbab61"
+    },
+    {
+      "path": "updates/2026-12-02/report.md",
+      "git_blob": "c1f4e9e585c063dcaee66e785ed8b583f92b1bcb"
+    },
+    {
+      "path": "updates/2026-12-03/report.md",
+      "git_blob": "35e3f63c351fcb411a2c2581a1bd36b4c8e33075"
+    },
+    {
+      "path": "updates/2026-12-04/report.md",
+      "git_blob": "4e86b7a30af87da0f2bf13c8ae8d66746679e3d4"
+    },
+    {
+      "path": "updates/2026-12-13/report.md",
+      "git_blob": "ec561ceec66bc9805f467b346bf7e09a8f51ea0b"
+    },
+    {
+      "path": "updates/2026-12-14/report.md",
+      "git_blob": "2e066a5b487f47adfb47f282c6854714d3f37151"
+    },
+    {
+      "path": "updates/2026-12-15/report.md",
+      "git_blob": "59196a1236a85715ec3aa2678a9d8e1ba58131d3"
+    },
+    {
+      "path": "updates/2026-12-16/report.md",
+      "git_blob": "b6e79c926696650ddd83d0defc4927fc7ff2d816"
+    },
+    {
+      "path": "updates/2026-12-17/report.md",
+      "git_blob": "074f83863cccfcffee24f6641b980e5b4b7cb5bc"
+    },
+    {
+      "path": "updates/2026-12-18/report.md",
+      "git_blob": "68a9f8b9353b86212119901d3f80b6a44a1f6570"
+    },
+    {
+      "path": "updates/2026-12-19/report.md",
+      "git_blob": "c2094641cf5981e5c9d9eeedb08fc1f173103d29"
+    },
+    {
+      "path": "updates/2026-12-20/report.md",
+      "git_blob": "62b232479a3cfb6ed5be6430dd4059a9f192fea4"
+    },
+    {
+      "path": "updates/2026-12-21/report.md",
+      "git_blob": "e70d9ed546c3ffa66266aca52d97c6b5b8478ddf"
+    },
+    {
+      "path": "updates/2026-12-22/report.md",
+      "git_blob": "60d412be8503c550ebb9c17236f9259946d277c2"
+    },
+    {
+      "path": "updates/2026-12-23/report.md",
+      "git_blob": "fc5bbab8930217293e98aec4c75bb7da7cae8e3c"
+    },
+    {
+      "path": "updates/2026-12-24/report.md",
+      "git_blob": "7761fe4e43c25297795e82c952a58119cdfe7192"
+    },
+    {
+      "path": "updates/2026-12-25/report.md",
+      "git_blob": "c41f877e7f94fa8496755355fdde1c67b8504c0c"
+    },
+    {
+      "path": "updates/2026-12-26/report.md",
+      "git_blob": "d136e86c19e15b2f7c043b6281ad8a7bc1d3c95f"
+    },
+    {
+      "path": "updates/2026-12-27/report.md",
+      "git_blob": "c55496e1cd468255abdeae8ef8a9461482bd2ac6"
+    },
+    {
+      "path": "updates/2026-12-28/report.md",
+      "git_blob": "6f0eaaf2ea459457eaa330e241fe26200f03ab3f"
+    },
+    {
+      "path": "updates/2026-12-29/report.md",
+      "git_blob": "31353b586afb77bdbc554f09ca5109cc9ef763b1"
+    },
+    {
+      "path": "updates/2026-12-30/report.md",
+      "git_blob": "69a91c0d3b9ce15e183f4b3c417a368c7d2ceed3"
+    },
+    {
+      "path": "updates/2026-12-31/report.md",
+      "git_blob": "b84a79fee30bd7ced14e68977ef829b7668090f1"
+    },
+    {
+      "path": "updates/2027-01-01/report.md",
+      "git_blob": "8c007249fd146b3b0781261207713ada24b4be15"
+    }
+  ],
+  "weekly": [
+    {
+      "path": "updates/2026-10-11-weekly-synthesis.md",
+      "git_blob": "f035a8bf6e938deb3aaecd5d1b88d37c2d8d3ef9"
+    },
+    {
+      "path": "updates/2026-10-18-weekly-synthesis.md",
+      "git_blob": "ebc94825acc3d65a2c95e524e1c4de158a260696"
+    },
+    {
+      "path": "updates/2026-10-25-weekly-synthesis.md",
+      "git_blob": "1125f58e5270224a1153260fae2a64f5c134a473"
+    },
+    {
+      "path": "updates/2026-11-01-weekly-synthesis.md",
+      "git_blob": "8932f97cf24f97571b5752435404c1abcd589402"
+    },
+    {
+      "path": "updates/2026-11-08-weekly-synthesis.md",
+      "git_blob": "861b36dcd3e0ee843e70d0854666a62b4bcc217c"
+    },
+    {
+      "path": "updates/2026-11-22-weekly-synthesis.md",
+      "git_blob": "f45d2a19b20d3be4353dc9262d7587b9e47b6949"
+    },
+    {
+      "path": "updates/2026-11-29-weekly-synthesis.md",
+      "git_blob": "32d1c8970c0984f7e3d40ca31e65d86cfb216407"
+    },
+    {
+      "path": "updates/2026-12-06-weekly-synthesis.md",
+      "git_blob": "c6a1ca0fa41f2ee26314261c4ac76b7de24a2c4f"
+    }
+  ],
+  "monthly": [
+    {
+      "path": "updates/2026-11-01-monthly/report.md",
+      "git_blob": "9a3a09ca7ba62c5ab573577686a59f0e1b001bbd"
+    },
+    {
+      "path": "updates/2026-12-01-monthly/report.md",
+      "git_blob": "9c80d7dca63d996ccb05ab360b3d8fc6a3f033de"
+    },
+    {
+      "path": "updates/2027-01-01-monthly/report.md",
+      "git_blob": "b9389d1831cd321d9b400274177d26ec0d14971e"
+    }
+  ],
+  "selected_sources": [
+    {
+      "path": "README.md",
+      "git_blob": "4c3bafbd09ca4073d183cef267c746afa09147bf"
+    },
+    {
+      "path": "RESEARCH_PROTOCOL.md",
+      "git_blob": "d69c21b73447f7ad9df0a3949b7fcaf57dd5ddde"
+    },
+    {
+      "path": "STATUS.md",
+      "git_blob": "0093062fa595212fe50684e56fcaa4cd25f9bf14"
+    },
+    {
+      "path": "foundation.md",
+      "git_blob": "703369ed00a488e22b0ca80e3f55cb6e76a2a564"
+    },
+    {
+      "path": "hypotheses.md",
+      "git_blob": "55189fc18ddcbd1df8aeba6cc88e00915ec4827d"
+    },
+    {
+      "path": "roadmap.md",
+      "git_blob": "39e68164679ecf6741487ce26dceaf22479a3ddf"
+    },
+    {
+      "path": "RESEARCH_OVERVIEW.md",
+      "git_blob": "3f7315ffab80e2bd3ce54c94d956f03fc97145f8"
+    },
+    {
+      "path": "updates/2027-01-01-monthly/portfolio.json",
+      "git_blob": "7615141729f71d304daba16a7f06795e342221c3"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/report.md",
+      "git_blob": "22bad6ed99ef5c05d96e3db38d7bd7f9479a1273"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/genetics/report.md",
+      "git_blob": "71eeb2afad1a3f15b031cf7c968a4cad8d57625c"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/model/plan.md",
+      "git_blob": "c35cb08f6d63cb92337ca7c917ec28f2eeb58b54"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/model/analyze.py",
+      "git_blob": "c4d596df47e49878ae080b084c7a1545a434575e"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/model/test_analysis.py",
+      "git_blob": "48cfbf334a357db5bc9a49fb80c6124bb814407c"
+    },
+    {
+      "path": "analyses/causal_synthesis/2026-10-28/model/results.json",
+      "git_blob": "58dfd6d2c827f6117056434fe48fb15a255ea0ce"
+    },
+    {
+      "path": "analyses/data_feasibility/2026-10-10-audit.md",
+      "git_blob": "0a2e3b9b0808eb8fbc84b2e8738dc4c976cac895"
+    },
+    {
+      "path": "analyses/data_feasibility/2026-10-11-adult-audit.md",
+      "git_blob": "e6c3602e5434ac79900ad4bda27401a6497744e7"
+    },
+    {
+      "path": "analyses/cbit_maintenance/2026-10-15/report.md",
+      "git_blob": "2f525b8cc877315352bbf9a3a881c6216abb2506"
+    },
+    {
+      "path": "analyses/mns_attrition/report.md",
+      "git_blob": "a60134b29e3f7b8abd357092a64bad928138e0b0"
+    },
+    {
+      "path": "analyses/network_provenance/2026-11-05/report.md",
+      "git_blob": "96492f01ef54f6b0e6d77528e95247e3a9fe571d"
+    },
+    {
+      "path": "analyses/h18_measurement/2026-11-09/report.md",
+      "git_blob": "6db295da50e3ee7863947bf467ea2aef9fe89a9f"
+    }
+  ],
+  "reproduction": {
+    "command": "cd analyses/causal_synthesis/2026-10-28/model; PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_analysis.py",
+    "tests_passed": 10,
+    "exit_code": 0,
+    "archived_output_match": true,
+    "type": "synthetic verification only"
+  },
+  "adjacent_primary_abstracts": {
+    "method": "targeted indexed search and official EFetch",
+    "ids": [
+      "34384227",
+      "39431909",
+      "39160351",
+      "40982287",
+      "42297980",
+      "38941871"
+    ],
+    "full_text_limit": "direct PMC and publisher web reads blocked on selected sources; abstract-level claims only"
+  }
+}
