@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T03:08:17.305Z",
-  "lastResearchDate": "2026-12-31",
+  "updatedAt": "2027-01-01T02:43:55.348Z",
+  "lastResearchDate": "2027-01-01",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "A study of 103 children and adults with tic disorders reported substantial improvement during a brief clinic trial and at later visits. Of the 60 people who reached a low tic score, 25 later crossed above that threshold. In the attendance records, 59 of 102 had not returned for at least 180 days. The study is encouraging but uncontrolled, and does not establish lasting improvement after practice ends. An earlier eight-child study also reports inconsistent score averages. No new indexed paper or trial result appeared in today's bounded scan.",
+  "latestSummary": "Pain deserves attention alongside tic scores at every age. In one insurance study, older Medicaid women with tic-disorder codes had the highest recorded chronic pain burden, while the youngest group had the largest relative difference from same-age comparisons. A separate study's child and parent reports cannot establish individual agreement from totals alone. A newly indexed mouse study is an exploratory mechanistic lead, not human treatment evidence.",
   "timeline": [
+    {
+      "date": "2027-01-01",
+      "title": "How do we measure pain across ages?",
+      "type": "Primary observational studies, aggregate measurement audit and preclinical evidence scan",
+      "summary": "Pain deserves attention alongside tic scores at every age. In one insurance study, older Medicaid women with tic-disorder codes had the highest recorded chronic pain burden, while the youngest group had the largest relative difference from same-age comparisons. A separate study's child and parent reports cannot establish individual agreement from totals alone. A newly indexed mouse study is an exploratory mechanistic lead, not human treatment evidence.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2027-01-01/report.md"
+    },
     {
       "date": "2026-12-31",
       "title": "Does relief at a clinic visit mean lasting remission?",
@@ -165,13 +172,6 @@
       "type": "Evidence scan and aggregate methods check",
       "summary": "No new primary finding was verified in this limited scan. In a recent stimulation trial, the counts from two periods don’t show whether the same people reported problems in both. We checked what those counts can and cannot tell us.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-01/report.md"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Tic scores and daily life were measured at different stages",
-      "type": "Evidence scan and protocol check",
-      "summary": "No new primary study or material safety finding was verified in this search. A protocol check confirmed that the recent UK stimulation trial tested tic severity under masking, but scheduled quality-of-life questionnaires before surgery and after open adjustment.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-11-30/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,7 +208,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "linkState": "Publisher returned HTTP 200"
     }
   ],
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2026-12-31",
+  "activityEditionDate": "2027-01-01",
   "featuredActivityId": "rest-or-leave"
 }
