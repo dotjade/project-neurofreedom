@@ -1,0 +1,152 @@
+{
+  "base_commit": "7ef19260693893ca4a542774d2f489030c4ffa6d",
+  "december_daily_reports": 23,
+  "missing_daily_dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+  ],
+  "sources": [
+    {
+      "path": "updates/2026-12-01/report.md",
+      "git_blob": "80be263d769a8c31b58f088c2f59031c1cfbab61"
+    },
+    {
+      "path": "updates/2026-12-02/report.md",
+      "git_blob": "c1f4e9e585c063dcaee66e785ed8b583f92b1bcb"
+    },
+    {
+      "path": "updates/2026-12-03/report.md",
+      "git_blob": "35e3f63c351fcb411a2c2581a1bd36b4c8e33075"
+    },
+    {
+      "path": "updates/2026-12-04/report.md",
+      "git_blob": "4e86b7a30af87da0f2bf13c8ae8d66746679e3d4"
+    },
+    {
+      "path": "updates/2026-12-13/report.md",
+      "git_blob": "ec561ceec66bc9805f467b346bf7e09a8f51ea0b"
+    },
+    {
+      "path": "updates/2026-12-14/report.md",
+      "git_blob": "2e066a5b487f47adfb47f282c6854714d3f37151"
+    },
+    {
+      "path": "updates/2026-12-15/report.md",
+      "git_blob": "59196a1236a85715ec3aa2678a9d8e1ba58131d3"
+    },
+    {
+      "path": "updates/2026-12-16/report.md",
+      "git_blob": "b6e79c926696650ddd83d0defc4927fc7ff2d816"
+    },
+    {
+      "path": "updates/2026-12-17/report.md",
+      "git_blob": "074f83863cccfcffee24f6641b980e5b4b7cb5bc"
+    },
+    {
+      "path": "updates/2026-12-18/report.md",
+      "git_blob": "68a9f8b9353b86212119901d3f80b6a44a1f6570"
+    },
+    {
+      "path": "updates/2026-12-19/report.md",
+      "git_blob": "c2094641cf5981e5c9d9eeedb08fc1f173103d29"
+    },
+    {
+      "path": "updates/2026-12-20/report.md",
+      "git_blob": "62b232479a3cfb6ed5be6430dd4059a9f192fea4"
+    },
+    {
+      "path": "updates/2026-12-21/report.md",
+      "git_blob": "e70d9ed546c3ffa66266aca52d97c6b5b8478ddf"
+    },
+    {
+      "path": "updates/2026-12-22/report.md",
+      "git_blob": "60d412be8503c550ebb9c17236f9259946d277c2"
+    },
+    {
+      "path": "updates/2026-12-23/report.md",
+      "git_blob": "fc5bbab8930217293e98aec4c75bb7da7cae8e3c"
+    },
+    {
+      "path": "updates/2026-12-24/report.md",
+      "git_blob": "7761fe4e43c25297795e82c952a58119cdfe7192"
+    },
+    {
+      "path": "updates/2026-12-25/report.md",
+      "git_blob": "c41f877e7f94fa8496755355fdde1c67b8504c0c"
+    },
+    {
+      "path": "updates/2026-12-26/report.md",
+      "git_blob": "d136e86c19e15b2f7c043b6281ad8a7bc1d3c95f"
+    },
+    {
+      "path": "updates/2026-12-27/report.md",
+      "git_blob": "c55496e1cd468255abdeae8ef8a9461482bd2ac6"
+    },
+    {
+      "path": "updates/2026-12-28/report.md",
+      "git_blob": "6f0eaaf2ea459457eaa330e241fe26200f03ab3f"
+    },
+    {
+      "path": "updates/2026-12-29/report.md",
+      "git_blob": "31353b586afb77bdbc554f09ca5109cc9ef763b1"
+    },
+    {
+      "path": "updates/2026-12-30/report.md",
+      "git_blob": "69a91c0d3b9ce15e183f4b3c417a368c7d2ceed3"
+    },
+    {
+      "path": "updates/2026-12-31/report.md",
+      "git_blob": "b84a79fee30bd7ced14e68977ef829b7668090f1"
+    },
+    {
+      "path": "updates/2026-12-06-weekly-synthesis.md",
+      "git_blob": "c6a1ca0fa41f2ee26314261c4ac76b7de24a2c4f"
+    },
+    {
+      "path": "updates/2027-01-01/report.md",
+      "git_blob": "8c007249fd146b3b0781261207713ada24b4be15"
+    },
+    {
+      "path": "updates/2026-12-01-monthly/report.md",
+      "git_blob": "9c80d7dca63d996ccb05ab360b3d8fc6a3f033de"
+    },
+    {
+      "path": "updates/2026-12-01-monthly/portfolio.json",
+      "git_blob": "02eb8b1aed1280518e1b61740a92627e7a891e98"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "4c3bafbd09ca4073d183cef267c746afa09147bf"
+    },
+    {
+      "path": "RESEARCH_PROTOCOL.md",
+      "git_blob": "d69c21b73447f7ad9df0a3949b7fcaf57dd5ddde"
+    },
+    {
+      "path": "STATUS.md",
+      "git_blob": "0093062fa595212fe50684e56fcaa4cd25f9bf14"
+    },
+    {
+      "path": "RESEARCH_OVERVIEW.md",
+      "git_blob": "3f7315ffab80e2bd3ce54c94d956f03fc97145f8"
+    },
+    {
+      "path": "hypotheses.md",
+      "git_blob": "55189fc18ddcbd1df8aeba6cc88e00915ec4827d"
+    },
+    {
+      "path": "roadmap.md",
+      "git_blob": "39e68164679ecf6741487ce26dceaf22479a3ddf"
+    },
+    {
+      "path": "evidence.jsonl",
+      "git_blob": "e61004287985019097773557e24f5b2c925848e5"
+    }
+  ]
+}
