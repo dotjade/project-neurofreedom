@@ -1,10 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:43:55.348Z",
-  "lastResearchDate": "2027-01-01",
+  "updatedAt": "2027-01-02T02:56:45.879Z",
+  "lastResearchDate": "2027-01-02",
   "cadence": "Daily scheduled review; publication follows verified work.",
-  "latestSummary": "Pain deserves attention alongside tic scores at every age. In one insurance study, older Medicaid women with tic-disorder codes had the highest recorded chronic pain burden, while the youngest group had the largest relative difference from same-age comparisons. A separate study's child and parent reports cannot establish individual agreement from totals alone. A newly indexed mouse study is an exploratory mechanistic lead, not human treatment evidence.",
+  "latestSummary": "In a mouse study, icaritin reduced repetitive movements and overall activity, but the published measures cannot establish a tic-specific effect. A separate signaling experiment lacked a comparison group and behavioral follow-up. Microbial changes did not consistently move toward control values. These are preclinical clues, not human treatment evidence.",
   "timeline": [
+    {
+      "date": "2027-01-02",
+      "title": "Does less movement mean fewer tics?",
+      "type": "Primary preclinical study and aggregate evidence audit",
+      "summary": "In a mouse study, icaritin reduced repetitive movements and overall activity, but the published measures cannot establish a tic-specific effect. A separate signaling experiment lacked a comparison group and behavioral follow-up. Microbial changes did not consistently move toward control values. These are preclinical clues, not human treatment evidence.",
+      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2027-01-02/report.md"
+    },
     {
       "date": "2027-01-01",
       "title": "How do we measure pain across ages?",
@@ -165,13 +172,6 @@
       "type": "Evidence scan and randomized-cohort outcome check",
       "summary": "No new primary finding was verified in this limited scan. In one trial of older teens and adults, tic severity improved more with behavior therapy, but the same trial did not establish a matching benefit in self-reported work interference. Those are different outcomes.",
       "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-02/report.md"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "When two safety counts may include the same people",
-      "type": "Evidence scan and aggregate methods check",
-      "summary": "No new primary finding was verified in this limited scan. In a recent stimulation trial, the counts from two periods don’t show whether the same people reported problems in both. We checked what those counts can and cannot tell us.",
-      "record": "https://github.com/dotjade/project-neurofreedom/blob/main/updates/2026-12-01/report.md"
     }
   ],
   "findings": [
@@ -181,7 +181,7 @@
       "type": "Primary observational registry study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155917/",
       "label": "International Tourette DBS Registry, 2026",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "linkState": "Direct PubMed returned HTTP 203; not verified broken"
     },
     {
@@ -190,7 +190,7 @@
       "type": "Primary qualitative study",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10863457/",
       "label": "Isaacs and colleagues, 2024",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "linkState": "Direct PMC returned HTTP 203; not verified broken"
     },
     {
@@ -199,7 +199,7 @@
       "type": "Primary longitudinal study",
       "url": "https://www.neurology.org/doi/10.1212/01.WNL.0000086370.10186.7C",
       "label": "Pappert and colleagues, 2003",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "linkState": "Automated publisher fetch returned HTTP 403; not verified broken"
     },
     {
@@ -208,7 +208,7 @@
       "type": "Primary adult cohort study",
       "url": "https://link.springer.com/article/10.1186/s44247-026-00284-7",
       "label": "Ivanova and colleagues, 2026",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "linkState": "Publisher returned HTTP 200"
     }
   ],
@@ -275,6 +275,6 @@
     "trend": [],
     "message": "No public ratings are collected yet. There are no votes or trends to show."
   },
-  "activityEditionDate": "2027-01-01",
+  "activityEditionDate": "2027-01-02",
   "featuredActivityId": "rest-or-leave"
 }
